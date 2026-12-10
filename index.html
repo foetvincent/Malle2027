@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b18">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Malle 2027">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Promille · Getränkekarte · Liedtextsicherheit – die Bootcamp-App für den Eifel-Trip.">
+<meta property="og:title" content="Malle 2027 Bootcamp 🌴">
+<meta property="og:description" content="Promille · Getränkekarte · Liedtextsicherheit – die Bootcamp-App für den Eifel-Trip.">
+<title>Malle 2027 Bootcamp</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌴%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#070b18;--card:rgba(255,255,255,.06);--bd:rgba(255,255,255,.12);--tx:#eef2ff;--mu:#9aa6c7;--or:#ffb020;--rd:#ff4d5e;--gr:#2ee59d;--pu:#c084fc}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#070b18}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--tx);background:var(--bg);min-height:100vh;min-height:100dvh;padding-bottom:calc(96px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+button{touch-action:manipulation;font-family:inherit}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;animation:float 16s ease-in-out infinite;will-change:transform}
+.bg i:nth-child(1){width:380px;height:380px;background:#ff6a3d;top:-100px;left:-80px}
+.bg i:nth-child(2){width:420px;height:420px;background:#7c3aed;bottom:-120px;right:-100px;animation-delay:-5s}
+.bg i:nth-child(3){width:300px;height:300px;background:#06b6d4;top:40%;left:55%;animation-delay:-9s;opacity:.3}
+@keyframes float{50%{transform:translate(40px,-50px) scale(1.15)}}
+header{padding:calc(24px + env(safe-area-inset-top)) 18px 8px;text-align:center;animation:down .8s cubic-bezier(.2,.8,.2,1)}
+header .logo{width:70px;height:70px;display:inline-block;animation:sway 3.5s ease-in-out infinite;transform-origin:50% 90%}
+header h1{margin:2px 0 0;font-size:1.7rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,#ffb020,#ff4d5e,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:4px 0 0;color:var(--mu);font-size:.9rem}
+@keyframes sway{50%{transform:rotate(6deg)}}
+@keyframes down{from{opacity:0;transform:translateY(-20px)}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+@keyframes inx{from{opacity:0;transform:translateX(-14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes sheet{from{transform:translateY(60px);opacity:0}}
+main{max-width:880px;margin:auto;padding:12px 14px}
+.tab{display:none}.tab.on{display:block}
+.tab.on .card{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
+.tab.on .card:nth-child(2){animation-delay:.08s}.tab.on .card:nth-child(3){animation-delay:.16s}
+.card{background:var(--card);border:1px solid var(--bd);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+h2{margin:0 0 12px;font-size:1.05rem;font-weight:700;display:flex;gap:10px;align-items:center}
+h2 svg.i{color:var(--or);font-size:1.3em}
+label{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);margin:10px 0 5px}
+input{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--bd);background:rgba(0,0,0,.3);color:#fff;font-size:16px;outline:0;transition:.2s;font-family:inherit;-webkit-appearance:none;appearance:none;min-height:46px}
+input:focus{border-color:var(--or);box-shadow:0 0 0 3px rgba(255,176,32,.2)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:rgba(0,0,0,.3);border-radius:14px;padding:4px;border:1px solid var(--bd)}
+.seg button{border:0;background:none;color:var(--mu);padding:10px;border-radius:10px;font-size:1rem;cursor:pointer;transition:.25s}
+.seg button.on{background:linear-gradient(135deg,var(--or),#ff6a3d);color:#1a1000;font-weight:700;box-shadow:0 4px 14px rgba(255,120,40,.4)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+@media(max-width:560px){.hero{grid-template-columns:1fr}}
+.gauge{position:relative;width:200px;height:200px;margin:auto}
+.gauge svg{transform:rotate(-90deg);width:100%;height:100%}
+.gauge circle{fill:none;stroke-width:14;stroke-linecap:round}
+.gauge .trk{stroke:rgba(255,255,255,.08)}
+.gauge .val{stroke:var(--pu);filter:drop-shadow(0 0 8px var(--pu))}
+.gauge .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.gauge .mid b{font-size:2.6rem;font-weight:800;line-height:1}
+.gauge .mid span{font-size:.7rem;color:var(--mu);text-transform:uppercase;letter-spacing:.1em;margin-top:4px;text-align:center}
+.bacbig{text-align:center}
+.bacbig .n{font-size:3.4rem;font-weight:800;letter-spacing:-.03em;transition:color .4s}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:7px 14px;border-radius:99px;font-size:.85rem;font-weight:600;margin-top:6px;transition:.4s}
+.dot{width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.4}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.stat{background:rgba(0,0,0,.28);border:1px solid var(--bd);border-radius:16px;padding:12px;text-align:center}
+.stat small{display:block;color:var(--mu);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em}
+.stat b{font-size:1.25rem}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--bd);background:rgba(0,0,0,.25);color:var(--mu);padding:8px 14px;border-radius:99px;font-size:.85rem;cursor:pointer;transition:.25s}
+.chip.on{background:linear-gradient(135deg,var(--or),#ff6a3d);color:#1a1000;font-weight:700;border-color:transparent}
+.searchw{position:relative;margin-bottom:6px}.searchw svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mu);font-size:1.1rem;pointer-events:none}
+.searchw input{padding-left:42px}
+.cat{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--or);margin:16px 0 4px}
+.drink{display:flex;align-items:center;justify-content:space-between;padding:8px 12px 8px 8px;border-radius:18px;margin:6px 0;background:rgba(0,0,0,.22);border:1px solid transparent;transition:.25s;animation:inx .4s both}
+.drink.has{border-color:rgba(255,176,32,.55);background:rgba(255,176,32,.08)}
+.drink .l{display:flex;gap:12px;align-items:center;min-width:0}
+.dic{flex:none;width:52px;height:52px;border-radius:15px;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;transition:.3s}
+.dic svg{width:42px;height:42px;overflow:visible}
+.drink.has .dic{transform:scale(1.08) rotate(-4deg)}
+.drink .nm{font-weight:600;font-size:.95rem}
+.drink small{display:block;color:var(--mu);font-size:.75rem;margin-top:1px}
+.rbtn{margin-top:5px;border:1px solid var(--bd);background:rgba(255,255,255,.07);color:var(--mu);border-radius:99px;padding:3px 10px 3px 8px;font-size:.72rem;cursor:pointer;display:inline-flex;gap:5px;align-items:center;transition:.2s}
+.rbtn:active{transform:scale(.93)}.rbtn:hover{color:#fff;border-color:var(--or)}
+.rbtn svg.i{font-size:1em;color:var(--or)}
+.ctr{display:flex;align-items:center;gap:10px;flex:none}
+.ctr button{width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:1.1rem;cursor:pointer;transition:.15s;display:flex;align-items:center;justify-content:center}
+.ctr button.p{background:linear-gradient(135deg,var(--or),#ff6a3d);color:#1a1000}
+.ctr button:active{transform:scale(.82)}
+.ctr span{min-width:24px;text-align:center;font-weight:800;font-size:1.1rem;display:inline-block}
+.pop{animation:pop .3s}@keyframes pop{50%{transform:scale(1.5)}}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.sum .pill{margin:0;background:rgba(255,255,255,.1)}
+.addrow{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px;align-items:end}
+@media(max-width:560px){.addrow{grid-template-columns:1fr 1fr}.addrow .nm2{grid-column:1/-1}}
+canvas{width:100%;height:300px;display:block;border-radius:16px;background:rgba(0,0,0,.25);touch-action:pan-y}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--mu);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px}
+.info{font-size:.78rem;color:var(--mu);line-height:1.5}
+.btn{border:0;border-radius:14px;padding:12px 18px;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;font-size:.95rem;transition:.2s;display:inline-flex;gap:8px;align-items:center;font-family:inherit}
+.btn:hover{background:rgba(255,255,255,.18)}
+.btn.pr{background:linear-gradient(135deg,var(--or),#ff6a3d);color:#1a1000;font-weight:700}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;padding:10px 10px calc(10px + env(safe-area-inset-bottom));z-index:10;pointer-events:none}
+nav div{pointer-events:auto;display:flex;gap:2px;padding:6px;border-radius:24px;background:rgba(15,20,40,.78);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--bd);box-shadow:0 10px 40px rgba(0,0,0,.5);width:100%;max-width:560px}
+nav button{flex:1;min-width:0;border:0;background:none;color:var(--mu);padding:9px 2px;border-radius:18px;font-size:.66rem;cursor:pointer;transition:.3s;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative}
+nav button svg.i{font-size:1.4rem;transition:.3s}
+nav button.on{background:linear-gradient(135deg,var(--or),#ff6a3d);color:#1a1000;font-weight:700}
+nav button.on svg.i{transform:translateY(-2px) scale(1.12)}
+.badge{position:absolute;top:2px;right:8px;background:var(--rd);color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;font-weight:700}
+.home{text-align:center;padding:22px 18px}
+.home .lbl{color:var(--mu);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+.home .promille{font-size:5rem;font-weight:900;letter-spacing:-.04em;line-height:1.05;margin:6px 0 4px;transition:color .4s;text-shadow:0 0 40px currentColor}
+.pie{position:relative;width:min(280px,72vw);aspect-ratio:1;margin:22px auto 14px;border-radius:50%;background:conic-gradient(var(--gr) 0%,rgba(255,255,255,.08) 0);box-shadow:0 0 0 8px rgba(255,255,255,.05),0 20px 60px rgba(0,0,0,.5);animation:breathe 4s ease-in-out infinite}
+.pie::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.22),transparent 55%);pointer-events:none}
+.pie .mic{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;filter:drop-shadow(0 4px 10px rgba(0,0,0,.55));pointer-events:none}
+.pie .mic svg{width:34%;height:34%;color:#fff;stroke-width:1.7;animation:sway 2.5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.025)}}
+.pieinfo b{font-size:2.2rem;font-weight:800}
+.pieinfo div{color:var(--mu);font-size:.9rem;margin-top:2px}
+.pieinfo .lvl{color:var(--tx);font-weight:600;font-size:1rem;margin-top:6px}
+.hint{margin-top:18px;font-size:.85rem;color:var(--mu)}
+.hint .btn{margin-top:10px}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(3,6,15,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center}
+.ov.on{display:flex;animation:fade .25s}
+.sheet{width:100%;max-width:560px;max-height:88vh;max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:#111833;border:1px solid var(--bd);border-radius:26px 26px 0 0;padding:18px 18px calc(26px + env(safe-area-inset-bottom));animation:sheet .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 -10px 60px rgba(0,0,0,.6)}
+.sh-h{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.sh-h .dic{width:64px;height:64px}.sh-h .dic svg{width:52px;height:52px}
+.sh-h h3{margin:0;font-size:1.2rem;flex:1}
+.xbtn{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:1.2rem;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.tag{background:rgba(255,255,255,.08);border:1px solid var(--bd);border-radius:99px;padding:5px 11px;font-size:.75rem;color:var(--mu)}
+.sheet h4{margin:16px 0 8px;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--or)}
+.sheet ul,.sheet ol{margin:0;padding:0;list-style:none}
+.sheet li{display:flex;gap:12px;align-items:flex-start;padding:9px 12px;background:rgba(0,0,0,.25);border-radius:12px;margin-bottom:6px;font-size:.92rem;line-height:1.4;animation:inx .35s both}
+.sheet ul li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--or);margin-top:6px}
+.sheet ol{counter-reset:s}.sheet ol li::before{counter-increment:s;content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--or),#ff6a3d);color:#1a1000;font-weight:800;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+.sh-n{font-size:.75rem;color:var(--mu);line-height:1.5;margin-top:12px}
+.me-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.me-row b{font-size:1.05rem}
+.live{display:inline-flex;gap:7px;align-items:center;font-size:.78rem;color:var(--mu)}
+.live .dot{width:8px;height:8px}
+.live.on{color:var(--gr)}.live.off{color:var(--rd)}.live.off .dot{animation:none}
+.rk{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;margin:6px 0;background:rgba(0,0,0,.22);border:1px solid transparent;animation:inx .4s both}
+.rk.me{border-color:rgba(192,132,252,.7);background:rgba(192,132,252,.1)}
+.pos{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;background:rgba(255,255,255,.1);color:var(--mu)}
+.pos.p1{background:linear-gradient(135deg,#ffe27a,#f5a300);color:#3a2600;box-shadow:0 0 14px rgba(255,200,40,.55)}
+.pos.p2{background:linear-gradient(135deg,#f2f5ff,#aab4cc);color:#222a3a}
+.pos.p3{background:linear-gradient(135deg,#ffbf8a,#c8702a);color:#3a1c06}
+.rn{flex:1;min-width:0}
+.rn b{display:block;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.you{background:var(--pu);color:#1a0b2e;border-radius:99px;font-size:.65rem;padding:1px 7px;font-weight:800;vertical-align:1px}
+.rb{height:6px;border-radius:99px;background:rgba(255,255,255,.08);margin-top:6px;overflow:hidden}
+.rb i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--or),var(--rd));transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.rv{flex:none;font-weight:800;font-size:1.05rem;text-align:right}
+.empty{text-align:center;color:var(--mu);padding:18px 0;font-size:.9rem}
+.warn{background:rgba(255,77,94,.1);border:1px solid rgba(255,77,94,.4);border-radius:14px;padding:10px 12px;font-size:.8rem;color:#ffb3bb;line-height:1.45;margin-bottom:10px}
+.nameov{align-items:center;padding:18px}.nameov .sheet{border-radius:26px;max-width:420px;text-align:center}
+.nameov .logo2{width:64px;height:64px;margin:0 auto 6px}
+.nameov h3{margin:4px 0 6px;font-size:1.25rem}.nameov p{margin:0 0 14px;color:var(--mu);font-size:.88rem;line-height:1.45}
+.nameov .btn{width:100%;justify-content:center;margin-top:12px}
+.err{color:#ff8a94;font-size:.8rem;min-height:1.1em;margin-top:6px}
+.apill{display:none;margin:8px auto 0;width:max-content;align-items:center;gap:6px;padding:5px 12px;border-radius:99px;background:rgba(46,229,157,.14);color:var(--gr);font-size:.75rem;font-weight:700;cursor:pointer}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+textarea{min-height:110px;resize:vertical;font-size:13px;font-family:ui-monospace,Menlo,monospace}
+.btn.dg{background:rgba(255,77,94,.18);color:#ff8a95}
+.sheet.shake{animation:shake .4s}
+.lockic{flex:none;width:56px;height:56px;border-radius:16px;background:rgba(255,176,32,.14);color:var(--or);display:flex;align-items:center;justify-content:center;font-size:1.8rem}
+.msg{min-height:20px;margin-top:8px;font-size:.85rem;color:#ff8a95}
+.arow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tgl{display:flex;flex-wrap:wrap;gap:6px}
+.tg{border:1px solid var(--bd);background:rgba(0,0,0,.25);color:#fff;padding:6px 10px;border-radius:99px;font-size:.78rem;cursor:pointer;transition:.2s}
+.tg.off{opacity:.4;text-decoration:line-through}
+input:focus,textarea:focus{border-color:var(--or);box-shadow:0 0 0 3px rgba(255,176,32,.2)}
+textarea{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--bd);background:rgba(0,0,0,.3);color:#fff;outline:0;font-family:ui-monospace,Menlo,monospace;-webkit-appearance:none;appearance:none}
+
+.smiley{display:flex;flex-direction:column;align-items:center;margin:0 0 8px}
+.smiley svg{width:min(150px,40vw);height:auto;overflow:visible;filter:drop-shadow(0 8px 18px rgba(255,176,32,.35))}
+.smcap{font-size:.84rem;color:var(--mu);margin-top:6px;font-weight:600;transition:color .4s}
+.smiley[data-lv="3"] .smcap{color:var(--or)}
+.face{transform-origin:60px 60px;animation:smbob 3.4s ease-in-out infinite}
+@keyframes smbob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3px) rotate(2deg)}}
+.smiley[data-lv="3"] .face{animation:smlol .5s ease-in-out infinite}
+@keyframes smlol{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-4px) rotate(4deg)}}
+.smiley[data-lv="2"] .face{animation-duration:2.2s}
+.eye{transform-box:fill-box;transform-origin:center;animation:smblink 4.6s infinite}
+@keyframes smblink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.mouthg{transform-origin:60px 80px}
+.smiley[data-lv="3"] .mouthg{animation:smha .5s ease-in-out infinite}
+@keyframes smha{50%{transform:scaleY(.8)}}
+.tear{animation:smtear 1.2s ease-in infinite;opacity:0}
+.tear.b{animation-delay:.5s}
+@keyframes smtear{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(18px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.face,.eye,.mouthg,.tear{animation:none!important}}
+/* ===== Sperrbildschirm / Countdown ===== */
+#lock{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:max(20px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom));background:radial-gradient(900px 600px at 50% -10%,rgba(255,106,61,.28),transparent 60%),radial-gradient(700px 500px at 100% 100%,rgba(255,176,32,.14),transparent 60%),#070b18;color:#eef2ff;text-align:center;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;transition:opacity .8s}
+#lock.out{opacity:0;pointer-events:none}
+.lk-in{width:100%;max-width:560px}
+.lk-emoji{font-size:3.4rem;line-height:1;animation:lkfloat 3.2s ease-in-out infinite}
+@keyframes lkfloat{50%{transform:translateY(-8px)}}
+#lock h1{margin:.3em 0 .15em;font-size:clamp(1.7rem,7vw,2.6rem);font-weight:800;background:linear-gradient(90deg,#ffb020,#ff5d73,#c77dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lk-sub{color:#9aa6c7;margin:0 0 26px;font-size:.98rem}
+.lk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(6px,2vw,12px)}
+.lk-grid.nod{grid-template-columns:repeat(3,1fr)}
+.lk-grid.nod .lk-days{display:none}
+.lk-box{padding:clamp(12px,4vw,22px) 4px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:border-color .6s,box-shadow .6s}
+.lk-box b{display:block;font-size:clamp(1.7rem,9vw,3.4rem);line-height:1;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.lk-box span{display:block;margin-top:8px;font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#9aa6c7}
+.lk-motto{margin-top:22px;font-size:.85rem;color:#9aa6c7;min-height:1.3em;transition:opacity .4s}
+#lock.done .lk-box{border-color:#2ee59d;box-shadow:0 0 24px rgba(46,229,157,.35)}
+@media(prefers-reduced-motion:reduce){.lk-emoji{animation:none}}
+/* ===== Ergänzungen ===== */
+:root{color-scheme:dark}
+#app[hidden]{display:none}
+.vpill{background:rgba(255,176,32,.14);color:var(--or);cursor:default}
+.histline{margin-top:14px;font-size:.82rem;color:var(--mu);line-height:1.6}
+.histline:empty{display:none}
+.note{background:rgba(255,176,32,.1);border:1px solid rgba(255,176,32,.4);border-radius:14px;padding:10px 12px;font-size:.84rem;color:#ffd79a;line-height:1.45;margin-top:16px}
+.note .btn{margin-top:8px;padding:8px 14px;font-size:.85rem}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.seg3{grid-template-columns:1fr 1fr 1fr}
+.seg3 button{font-size:.84rem;padding:10px 4px}
+.band{font-size:.78rem;color:var(--mu);margin-top:8px;min-height:1.2em}
+.band:empty{display:none}
+.lysplit{font-size:.8rem;color:var(--mu);margin-top:3px}
+.lysplit:empty{display:none}
+.stat em{display:block;font-style:normal;font-size:.68rem;color:var(--mu);margin-top:2px;min-height:1em}
+.rbtn.del svg.i{color:var(--rd)}
+.rbtn.del:hover{border-color:var(--rd)}
+.nowlive{display:none;width:100%;justify-content:center;min-height:46px}
+.lrow{display:flex;align-items:center;gap:10px;padding:6px 8px 6px 6px;border-radius:14px;background:rgba(0,0,0,.22);margin:6px 0}
+.lrow input{width:auto;flex:none;min-height:38px;padding:6px 8px;font-size:15px;border-radius:10px}
+.lrow .ln{flex:1;min-width:0;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow small{flex:none;color:var(--mu);font-size:.74rem}
+.lrow .lx{flex:none;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,77,94,.14);color:#ff8a95;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:1rem}
+.pastday{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--mu);padding:8px 4px 2px;border-top:1px solid var(--bd);margin-top:8px}
+.rv small{display:block;font-size:.68rem;font-weight:500;color:var(--mu)}
+#daychips,#modechips{flex-wrap:wrap;overflow:visible;padding-bottom:6px}
+#modechips{padding-bottom:12px}
+.boardsub{font-size:.78rem;color:var(--mu);margin:0 0 6px;line-height:1.4}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,16px);z-index:60;display:flex;align-items:center;gap:12px;width:max-content;max-width:min(92vw,520px);padding:10px 10px 10px 16px;border-radius:16px;background:rgba(17,24,51,.97);border:1px solid var(--bd);box-shadow:0 10px 40px rgba(0,0,0,.55);font-size:.88rem;line-height:1.35;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast .btn{flex:none;padding:8px 12px;font-size:.85rem;color:var(--or)}
+.toast.noundo{padding-right:16px}
+</style></head><body>
+
+<!-- ===== Sperrbildschirm (verschwindet am Freischalt-Termin) ===== -->
+<div id="lock" role="timer" aria-label="Countdown bis zur Freischaltung"><div class="lk-in">
+<div class="lk-emoji">🌴</div>
+<h1 id="lkTitle">Malle 2027 Bootcamp</h1>
+<p class="lk-sub" id="lkSub"></p>
+<div class="lk-grid" id="lkGrid">
+<div class="lk-box lk-days"><b id="lkD">00</b><span>Tage</span></div>
+<div class="lk-box"><b id="lkH">00</b><span>Stunden</span></div>
+<div class="lk-box"><b id="lkM">00</b><span>Minuten</span></div>
+<div class="lk-box"><b id="lkS">00</b><span>Sekunden</span></div>
+</div>
+<div class="lk-motto" id="lkMotto"></div>
+</div></div>
+
+<!-- ===== App ===== -->
+<div id="app" hidden>
+<div class="bg"><i></i><i></i><i></i></div>
+<header><div class="logo" id="logo"></div><h1 id="appTitle">Malle 2027 Bootcamp</h1><p>Promille · Getränkekarte · Liedtextsicherheit</p>
+<div class="apill" id="apill" onclick="openAdmin()"><span data-ic="lock"></span>Admin aktiv</div>
+<div class="apill vpill" id="vpill"><span data-ic="lock"></span>Vorschau – für alle anderen noch gesperrt</div></header>
+<main>
+
+<section id="home" class="tab on">
+<div class="card home">
+<div class="smiley" id="smiley" data-lv="0" role="img" aria-label="Stimmung passend zum Promillewert">
+<svg viewBox="0 0 120 120" aria-hidden="true"><defs>
+<radialGradient id="smg" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#fff0a0"/><stop offset=".55" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff9a1f"/></radialGradient>
+<clipPath id="smclip"><path id="smclipP" d=""/></clipPath></defs>
+<g class="face">
+<circle cx="60" cy="60" r="52" fill="url(#smg)" stroke="#d9780f" stroke-width="2.5"/>
+<ellipse cx="38" cy="30" rx="16" ry="9" fill="#fff" opacity=".28" transform="rotate(-25 38 30)"/>
+<circle id="smCL" cx="30" cy="70" r="9" fill="#ff6b81" opacity="0"/><circle id="smCR" cx="90" cy="70" r="9" fill="#ff6b81" opacity="0"/>
+<g id="smBrows" fill="none" stroke="#7a4a0a" stroke-width="3.4" stroke-linecap="round"><path d="M28 36Q38 31 48 35"/><path d="M72 35Q82 31 92 36"/></g>
+<g transform="translate(40 52)"><g class="eye"><circle id="smEL" r="6" fill="#3a2205"/><circle cx="-2" cy="-2" r="2" fill="#fff"/></g><path id="smAL" d="M-9 3Q0 -10 9 3" fill="none" stroke="#3a2205" stroke-width="4.2" stroke-linecap="round" opacity="0"/></g>
+<g transform="translate(80 52)"><g class="eye"><circle id="smER" r="6" fill="#3a2205"/><circle cx="-2" cy="-2" r="2" fill="#fff"/></g><path id="smAR" d="M-9 3Q0 -10 9 3" fill="none" stroke="#3a2205" stroke-width="4.2" stroke-linecap="round" opacity="0"/></g>
+<g id="smTears"><path class="tear" d="M32 62q-5 8 0 11q5-3 0-11z" fill="#6ec8ff"/><path class="tear b" d="M88 62q-5 8 0 11q5-3 0-11z" fill="#6ec8ff"/></g>
+<g class="mouthg"><path id="smMouth" d="" fill="#4a1220" stroke="#4a1220" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#smclip)"><rect id="smTeeth" x="10" y="0" width="100" height="0" fill="#fff"/><ellipse id="smTongue" cx="60" cy="0" rx="12" ry="0" fill="#ff6b81"/></g></g>
+</g></svg><div class="smcap" id="smCap">Entspannt</div></div>
+<div class="lbl">Aktueller Promillewert</div>
+<div class="promille" id="hBac">0,00 ‰</div>
+<div class="pie" id="pie"><div class="mic"><span data-ic="mic"></span></div></div>
+<div class="pieinfo"><b id="hSafe">0 %</b><div>Liedtextsicherheit</div><div class="lysplit" id="hSplit"></div><div class="lvl" id="hLvl"></div><div id="hSub"></div></div>
+<div class="hint" id="hHint">Noch kein alkoholisches Getränk – Promille und Liedtextsicherheit starten mit deinem ersten Drink.<br><button class="btn pr" onclick="go('menu')"><span data-ic="glass"></span>Zur Getränkekarte</button></div>
+<div class="histline" id="hHist"></div>
+<div class="note" id="profNote" style="display:none">Für genaue Promillewerte: Trag im Rechner Größe, Alter und deine Trinkgewohnheit ein.<br><button class="btn" onclick="go('calc')"><span data-ic="user"></span>Jetzt eintragen</button></div>
+</div>
+</section>
+
+<section id="calc" class="tab">
+<div class="card"><h2><span data-ic="user"></span>Deine Daten</h2>
+<label>Geschlecht</label>
+<div class="seg" id="sexseg" role="group" aria-label="Geschlecht"><button class="on" data-v="m">Mann</button><button data-v="f">Frau</button></div>
+<div class="row3"><div><label for="w">Gewicht (kg)</label><input id="w" type="number" inputmode="decimal" value="80" min="30" max="250"></div>
+<div><label for="hgt">Größe (cm)</label><input id="hgt" type="number" inputmode="numeric" value="180" min="120" max="230"></div>
+<div><label for="age">Alter</label><input id="age" type="number" inputmode="numeric" value="25" min="16" max="99"></div></div>
+<label>Wie oft trinkst du Alkohol?</label>
+<div class="seg seg3" id="habseg" role="group" aria-label="Trinkgewohnheit"><button data-v="0">Selten</button><button class="on" data-v="1">Gelegentlich</button><button data-v="2">Regelmäßig</button></div>
+<div class="info" id="profInfo" style="margin-top:12px"></div>
+</div>
+
+<div class="card"><h2><span data-ic="clock"></span><span id="todayH">Heute</span></h2>
+<label>Mageninhalt</label>
+<div class="seg seg3" id="foodseg" role="group" aria-label="Mageninhalt"><button data-v="0">Nüchtern</button><button class="on" data-v="1">Etwas gegessen</button><button data-v="2">Gut gegessen</button></div>
+<div class="row"><div><label for="now">Uhrzeit prüfen</label><input id="now" type="time"></div><div><label>&nbsp;</label><button class="btn nowlive" onclick="liveNow()">Zurück zu jetzt</button></div></div>
+</div>
+
+<div class="card"><h2><span data-ic="chart"></span>Ergebnis</h2>
+<div class="hero">
+<div class="bacbig"><div class="n" id="bac">0,00 ‰</div><div class="pill" id="status"></div><div class="band" id="band"></div><div class="band" id="lyBand"></div></div>
+<div class="gauge"><svg viewBox="0 0 200 200"><circle class="trk" cx="100" cy="100" r="86"/><circle class="val" id="ring" cx="100" cy="100" r="86" stroke-dasharray="540.4" stroke-dashoffset="540.4"/></svg>
+<div class="mid"><b id="safeBig">0%</b><span>Liedtext-<br>sicherheit</span></div></div></div>
+<div class="stats"><div class="stat"><small>Alkohol</small><b id="gr">0 g</b><em id="grSub"></em></div><div class="stat"><small>Unter 0,5 ‰ ab</small><b id="drive">–</b><em id="driveSafe"></em></div><div class="stat"><small>Nüchtern ab</small><b id="sober">–</b><em id="soberSafe"></em></div></div>
+</div>
+<div class="card info" id="infoc"></div>
+</section>
+
+<section id="menu" class="tab">
+<div class="card"><h2><span data-ic="glass"></span>Getränkekarte</h2>
+<div class="sum"><span class="pill" id="total">0 Getränke</span><span class="pill" id="totalg">0 g Alkohol</span><button class="btn" onclick="resetDay()"><span data-ic="trash"></span>Zurücksetzen</button></div>
+<br><div class="searchw"><span data-ic="search"></span><input id="q" placeholder="Getränk suchen …" autocomplete="off" aria-label="Getränk suchen"></div>
+<div class="chips" id="chips"></div>
+<div id="list"></div></div>
+<div class="card"><h2><span data-ic="clock"></span><span id="logH">Verlauf heute</span></h2>
+<div class="info">Vergessen einzutragen? Tippe oben auf + und stell hier die richtige Uhrzeit ein – der Rechner nutzt die echten Zeiten.</div>
+<div id="logList"></div><div id="logPast"></div></div>
+<div class="card"><h2><span data-ic="plus"></span>Eigenes Getränk</h2>
+<div class="addrow"><div class="nm2"><label for="cn">Name</label><input id="cn" maxlength="40" placeholder="z. B. Hausmischung" autocomplete="off"></div><div><label for="cm">Menge (ml)</label><input id="cm" type="number" inputmode="numeric" value="300" min="1" max="5000"></div><div><label for="ca">Vol.-%</label><input id="ca" type="number" inputmode="decimal" value="8" min="0" max="96" step="0.1"></div><button class="btn pr" onclick="addCustom()">Hinzufügen</button></div></div>
+</section>
+
+<section id="board" class="tab">
+<div class="card"><h2><span data-ic="trophy"></span>Scoreboard</h2>
+<div class="me-row"><div>Du bist: <b id="meName">–</b></div><button class="btn" onclick="openName(true)"><span data-ic="pen"></span>Name ändern</button></div>
+<div class="me-row" style="margin-top:10px"><span class="live off" id="live"><span class="dot"></span><span id="liveTxt">offline</span></span><span class="live" id="cntTxt"></span></div>
+<div class="seg" id="shareseg" style="margin-top:12px" role="group" aria-label="Auf dem Scoreboard erscheinen"><button class="on" data-s="1">Ich bin dabei</button><button data-s="0">Versteckt</button></div>
+</div>
+<div class="card"><div class="chips" id="daychips"></div>
+<div class="chips" id="modechips"><button class="chip on" data-m="drinks">Getränke</button><button class="chip" data-m="bac">Promille</button><button class="chip" data-m="lyric">Liedtextsicherheit</button><button class="chip" data-m="af">💧 Alkoholfrei</button></div>
+<div class="boardsub" id="boardSub"></div><div id="warnbox"></div><div id="rank"></div>
+<div class="info" id="boardInfo" style="margin-top:10px"></div></div>
+</section>
+
+<section id="chart" class="tab">
+<div class="card"><h2><span data-ic="mic"></span>Liedtextsicherheit nach Uhrzeit</h2>
+<div class="row"><div><label for="now2">Uhrzeit prüfen</label><input id="now2" type="time"></div><div><label>&nbsp;</label><button class="btn nowlive" onclick="liveNow()">Zurück zu jetzt</button></div></div>
+<br><canvas id="cv1" width="860" height="320"></canvas>
+<div class="legend"><span><i style="background:#c084fc"></i>Liedtextsicherheit</span><span><i style="background:#fff"></i>Gewählte Uhrzeit</span><span><i style="background:rgba(255,255,255,.8);border-radius:50%"></i>Getränk</span></div>
+<p class="info" id="sfNote"></p></div>
+<div class="card"><h2><span data-ic="trend"></span>Promille-Verlauf</h2><canvas id="cv2" width="860" height="320"></canvas>
+<div class="legend"><span><i style="background:var(--or)"></i>Promille</span><span><i style="background:rgba(255,176,32,.3)"></i>Schwankungsbereich</span><span><i style="background:var(--rd)"></i>0,5 ‰</span><span><i style="background:#eab308"></i>0,3 ‰</span></div>
+<p class="info" id="bacNote"></p></div>
+</section>
+</main>
+
+<nav><div>
+<button class="on" data-t="home" aria-current="page"><span data-ic="home"></span>Home</button>
+<button data-t="calc"><span data-ic="calc"></span>Rechner</button>
+<button data-t="menu"><span data-ic="glass"></span>Getränke<b class="badge" id="badge" style="display:none">0</b></button>
+<button data-t="board"><span data-ic="trophy"></span>Rangliste</button>
+<button data-t="chart"><span data-ic="chart"></span>Diagramm</button>
+</div></nav>
+
+<div class="ov" id="ov"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+
+<div class="ov nameov" id="nameov"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="nameH">
+<div class="logo2" id="logo2"></div>
+<h3 id="nameH">Wie heißt du?</h3>
+<p>Dein Name erscheint auf dem Scoreboard. Nutze am besten einen Spitznamen – alle mit dem Link können ihn sehen.</p>
+<input id="nameIn" maxlength="20" placeholder="Dein Name" autocomplete="off" aria-label="Dein Name">
+<div class="err" id="nameErr"></div>
+<button class="btn pr" id="nameOk">Los geht's</button>
+<button class="btn" id="nameCancel" style="display:none">Abbrechen</button>
+</div></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastTxt"></span><button class="btn" id="toastUndo">Rückgängig</button></div>
+</div>
+
+<script>
+/* =====================================================================
+   EINSTELLUNGEN – hier kannst du alles Wichtige anpassen
+   ===================================================================== */
+const CONFIG={
+  /* Firebase Realtime Database (ohne Schrägstrich am Ende). Leer = Scoreboard nur lokal. */
+  DB_URL:"https://malle2027-default-rtdb.europe-west1.firebasedatabase.app",
+  /* Freischaltung: +01:00 = deutsche Winterzeit (MEZ) */
+  UNLOCK_AT:"2026-12-18T08:00:00+01:00",
+  TITLE:"Malle 2027 Bootcamp",
+  LOCK_SUB:"Die App öffnet am",
+  /* false = nur Stunden/Minuten/Sekunden (Stunden zählen dann über 24 hinaus) */
+  SHOW_DAYS:true,
+  /* Sprüche, die unter dem Countdown durchwechseln (leer lassen = keine) */
+  MOTTOS:["Trainingslager Eifel – Ziel: Malle 2027","Leber-Aufwärmprogramm läuft …","Textsicherheit wird geladen …","Eimer bereitstellen, Strohhalme zählen","Sonnencreme ist optional, Liedtexte nicht"],
+  /* Vorschau vor der Freischaltung: Seite mit #vorschau am Ende der Adresse öffnen */
+  PREVIEW_HASH:"#vorschau",
+  /* Trip-Tage: jeder bekommt ein eigenes Scoreboard, dazu eins für den ganzen Trip */
+  TRIP_DAYS:[["2026-12-18","Freitag"],["2026-12-19","Samstag"],["2026-12-20","Sonntag"]],
+  /* Ein Tag beginnt um diese Uhrzeit – Freitagnacht um 3 Uhr zählt also noch zum Freitag */
+  DAY_START_H:6,
+  /* Liedtextsicherheit = Partyzeit + Promille.
+     TIME_SHARE 0.6 → 60 % der Punkte kommen aus der Partyzeit (volle Punkte nach TIME_FULL_H Stunden),
+     40 % aus dem Promillewert (volle Punkte ab BAC_FULL ‰). Größerer TIME_SHARE = Zeit zählt mehr.
+     Die Partyzeit läuft bis TAIL_MIN Minuten nach dem letzten Getränk, danach sinkt alles mit dem Promillewert. */
+  LYRIC:{TIME_SHARE:0.6,TIME_FULL_H:5,BAC_FULL:1.0,TAIL_MIN:60},
+  /* In der Live-Rangliste erscheinen auch Leute ohne Getränk, wenn sie so lange aktiv waren (Std.) */
+  STALE_H:24
+};
+
+/* ===================== Grundlagen ===================== */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function sha256(ascii){
+function rightRotate(v,a){return (v>>>a)|(v<<(32-a));}
+var maxWord=Math.pow(2,32),result='',words=[],asciiBitLength=ascii.length*8,i,j;
+var hash=[],k=[],primeCounter=0,isComposite={};
+for(var candidate=2;primeCounter<64;candidate++){
+if(!isComposite[candidate]){for(i=0;i<313;i+=candidate)isComposite[i]=candidate;
+hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;}}
+ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';
+for(i=0;i<ascii.length;i++){j=ascii.charCodeAt(i);if(j>>8)return '';words[i>>2]|=j<<((3-i)%4)*8;}
+words[words.length]=((asciiBitLength/maxWord)|0);words[words.length]=(asciiBitLength);
+for(j=0;j<words.length;){var w=words.slice(j,j+=16);var oldHash=hash;hash=hash.slice(0,8);
+for(i=0;i<64;i++){var w15=w[i-15],w2=w[i-2];var a=hash[0],e=hash[4];
+var temp1=hash[7]+(rightRotate(e,6)^rightRotate(e,11)^rightRotate(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]+(w[i]=(i<16)?w[i]:(w[i-16]+(rightRotate(w15,7)^rightRotate(w15,18)^(w15>>>3))+w[i-7]+(rightRotate(w2,17)^rightRotate(w2,19)^(w2>>>10)))|0);
+var temp2=(rightRotate(a,2)^rightRotate(a,13)^rightRotate(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+hash=[(temp1+temp2)|0].concat(hash);hash[4]=(hash[4]+temp1)|0;}
+for(i=0;i<8;i++)hash[i]=(hash[i]+oldHash[i])|0;}
+for(i=0;i<8;i++)for(j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;result+=((b<16)?0:'')+b.toString(16);}
+return result;}
+const ADMIN_HASH='4e3728e4f3a9f724be3edc3ac53cc727442cc51101ca7f8c233be3be883150ca';
+const UI={
+lock:'<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 14.5v2.5"/>',
+home:'<path d="M3.5 11 12 3.5 20.5 11"/><path d="M5.5 9.5V20a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V9.5"/>',
+calc:'<rect x="5" y="2.5" width="14" height="19" rx="3"/><rect x="8" y="5.5" width="8" height="4" rx="1"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/>',
+glass:'<path d="M4.5 4h15L12 12.5z"/><path d="M12 12.5V20M8 20h8"/><path d="M16 2.5 11 9"/>',
+chart:'<rect x="4" y="12" width="4" height="8" rx="1.2"/><rect x="10" y="4" width="4" height="16" rx="1.2"/><rect x="16" y="9" width="4" height="11" rx="1.2"/>',
+trend:'<path d="M3 4v16h18"/><path d="m6.5 15 4-5 3.5 3 5-7"/>',
+mic:'<rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v4M8.5 21.5h7"/>',
+trash:'<path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6"/>',
+user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.6-7 8-7s8 2.5 8 7"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',
+search:'<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+book:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H12v16H5.5A1.5 1.5 0 0 0 4 21.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H12v16h6.5a1.5 1.5 0 0 1 1.5 1.5z"/>',
+x:'<path d="M6 6l12 12M18 6 6 18"/>',
+trophy:'<path d="M8 3.5h8v6a4 4 0 0 1-8 0z"/><path d="M8 5H5v1.8A3.2 3.2 0 0 0 8 10M16 5h3v1.8A3.2 3.2 0 0 1 16 10"/><path d="M12 13.5V17M8.5 20.5h7M9.5 17h5"/>',
+pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>'};
+const ic=n=>`<svg class="i" viewBox="0 0 24 24">${UI[n]}</svg>`;
+function hydrate(root=document){root.querySelectorAll('[data-ic]').forEach(e=>{e.outerHTML=ic(e.dataset.ic)})}
+const LOGO=`<svg viewBox="0 0 80 80"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff4d5e"/></linearGradient></defs>
+<circle cx="52" cy="30" r="20" fill="url(#sun)" opacity=".95"/>
+<path d="M5 66q35-10 70 0" stroke="#4dc3ff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 72q26-7 52 0" stroke="#4dc3ff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".6"/>
+<path d="M38 64c1-14 0-26-4-38" stroke="#7a4a21" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g fill="#2ee59d" stroke="#0e7a4f" stroke-width="1.2" stroke-linejoin="round"><path d="M34 26C24 16 12 18 6 26c10-4 18-1 28 0z"/><path d="M34 26C30 12 38 4 48 4c-6 6-8 14-14 22z"/><path d="M34 26c8-8 20-8 28 0-10-2-18 0-28 0z"/><path d="M34 26C22 28 16 38 18 46c4-9 10-14 16-20z"/><path d="M34 26c10 3 16 12 14 20-4-8-8-14-14-20z"/></g>
+<circle cx="31" cy="29" r="2.6" fill="#7a4a21"/><circle cx="37" cy="30" r="2.6" fill="#7a4a21"/></svg>`;
+$('logo').innerHTML=LOGO;$('logo2').innerHTML=LOGO.replace('id="sun"','id="sun2"').replace('url(#sun)','url(#sun2)');
+let uid=0;
+const LQ=(p,top,c)=>{const k='k'+(uid++);return `<clipPath id="${k}"><path d="${p}"/></clipPath><rect x="0" y="${top}" width="48" height="48" fill="${c}" clip-path="url(#${k})"/>`};
+const G=p=>`<path d="${p}" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.92)" stroke-width="1.8" stroke-linejoin="round"/>`;
+const ST=(d,w=2)=>`<path d="${d}" fill="none" stroke="rgba(255,255,255,.92)" stroke-width="${w}" stroke-linecap="round"/>`;
+const BUB=(pts)=>pts.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r||1}" fill="rgba(255,255,255,.7)"/>`).join('');
+const ICE=(pts)=>pts.map(([x,y,r])=>`<rect x="${x}" y="${y}" width="6" height="6" rx="1.5" fill="rgba(255,255,255,.45)" transform="rotate(${r||12} ${x+3} ${y+3})"/>`).join('');
+const slice=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="rgba(255,255,255,.85)" stroke-width="1.4"/><path d="M${x-r} ${y}H${x+r}M${x} ${y-r}V${y+r}M${x-r*.7} ${y-r*.7}L${x+r*.7} ${y+r*.7}M${x+r*.7} ${y-r*.7}L${x-r*.7} ${y+r*.7}" stroke="rgba(255,255,255,.6)" stroke-width=".8"/>`;
+const IC={
+pils:(c,a)=>{const P="M15 6h18l-2.2 34.2a2 2 0 0 1-2 1.8h-9.6a2 2 0 0 1-2-1.8z";return LQ(P,6,a)+LQ(P,13,c)+BUB([[21,30],[26,24],[24,35],[28,32]])+G(P)},
+weizen:(c,a)=>{const P="M13 5h22l-4.5 35.5a2 2 0 0 1-2 1.7h-9a2 2 0 0 1-2-1.7z";return LQ(P,5,a)+LQ(P,13,c)+BUB([[21,28],[27,22],[25,34]])+G(P)},
+stange:(c,a)=>{const P="M17 6h14l-.6 34a2 2 0 0 1-2 2h-8.8a2 2 0 0 1-2-2z";return LQ(P,6,a)+LQ(P,11,c)+BUB([[22,28],[26,22],[24,34]])+G(P)},
+mug:(c,a)=>{const P="M10 12h22v26a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3z";return ST("M32 17h3.5a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4H32",3)+LQ(P,12,a)+LQ(P,19,c)+`<circle cx="14.5" cy="12" r="4.5" fill="${a}"/><circle cx="22" cy="9.5" r="5.2" fill="${a}"/><circle cx="29" cy="12" r="4" fill="${a}"/>`+BUB([[17,30],[23,26],[20,35]])+G(P)},
+bottle:(c,a)=>{const P="M21 3h6v10c0 3 5 5 5 10v16a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V23c0-5 5-7 5-10z";return LQ(P,14,c)+`<rect x="16.5" y="26" width="15" height="11" rx="1.5" fill="${a}"/><rect x="20.5" y="1.8" width="7" height="3.2" rx="1" fill="${a}"/>`+G(P)},
+can:(c,a)=>{const P="M13 9h22v30a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3z";return `<path d="${P}" fill="${c}"/><rect x="13" y="21" width="22" height="9" fill="${a}"/><ellipse cx="24" cy="9" rx="11" ry="2.6" fill="rgba(255,255,255,.55)"/>`+G(P).replace('rgba(255,255,255,.1)','none')},
+bucket:(c,a)=>{const P="M9 18h30l-3.5 21a3 3 0 0 1-3 2.5h-17a3 3 0 0 1-3-2.5z";return ST("M20 18 15 4M27 18 33 3",2.6).replace(/rgba\(255,255,255,.92\)/,a)+LQ(P,22,c)+ICE([[14,24,-10],[22,27,14],[28,23,-6]])+G(P)+slice(37,17,5,a)},
+wine:(c,a)=>{const B="M14 5h20c1 12-3.5 20-10 20S13 17 14 5z";return LQ(B,13,c)+G(B)+ST("M24 25v14")+ST("M16.5 41.5h15",2.6)},
+spritz:(c,a)=>{const B="M10 8h28c0 13-6 21-14 21S10 21 10 8z";return LQ(B,13,c)+ICE([[16,14,-10],[24,16,14],[30,13,-6]])+G(B)+ST("M24 29v11")+ST("M16.5 41.5h15",2.6)+slice(37,9,6.2,a)},
+flute:(c,a)=>{const B="M19 4h10l-1.2 22c-.2 3-1.6 4.5-3.8 4.5S20.2 29 20 26z";return LQ(B,9,c)+BUB([[23,24],[25,18],[24,13],[22,20]])+G(B)+ST("M24 30.5V40")+ST("M17.5 41.5h13",2.6)},
+martini:(c,a)=>{const B="M7 8h34L24 27z";return LQ(B,13,c)+G(B)+ST("M24 27v13")+ST("M16.5 41.5h15",2.6)+ST("M31 4 21 19",1.6)+`<circle cx="21.5" cy="18" r="3.2" fill="${a}" stroke="rgba(255,255,255,.8)" stroke-width="1"/>`},
+highball:(c,a)=>{const P="M14 6h20l-2.3 34.5a2 2 0 0 1-2 1.5H18.3a2 2 0 0 1-2-1.5z";return ST("M29 2 26 28",2.6).replace(/rgba\(255,255,255,.92\)/,a)+LQ(P,12,c)+ICE([[18,16,-8],[25,20,15],[19,27,6]])+G(P)+`<path d="M10 9a6 6 0 0 1 12 0z" fill="${a}" stroke="rgba(255,255,255,.8)" stroke-width="1" transform="translate(3 -1)"/>`},
+hurricane:(c,a)=>{const P="M16 5h16c0 7 6 9 6 17 0 7-6 10-14 10S10 29 10 22c0-8 6-10 6-17z";return LQ(P,11,c)+BUB([[20,22],[27,18]])+G(P)+ST("M24 32v8")+ST("M16.5 41.5h15",2.6)+`<circle cx="35" cy="7" r="4.4" fill="${a}" stroke="rgba(255,255,255,.8)" stroke-width="1.2"/><path d="M30 6 38 2" stroke="rgba(255,255,255,.9)" stroke-width="1.6" stroke-linecap="round"/>`},
+shot:(c,a)=>{const P="M15 14h18l-2.6 24.5a2.5 2.5 0 0 1-2.5 2.2H20.1a2.5 2.5 0 0 1-2.5-2.2z";return LQ(P,19,c)+G(P)+`<path d="M18 40h12" stroke="rgba(255,255,255,.5)" stroke-width="1.4"/>`+(a&&a!=='none'?`<path d="M30 10a4 4 0 1 1 8 0z" fill="${a}" stroke="rgba(255,255,255,.8)" stroke-width="1"/>`:'')},
+snifter:(c,a)=>{const B="M15 14h18c5 5 4 20-9 20S10 19 15 14z";return LQ(B,24,c)+G(B)+ST("M24 34v5")+ST("M17.5 41h13",2.6)},
+jug:(c,a)=>{const P="M12 9h20v29a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z";return ST("M32 14h3.5a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H32",3)+LQ(P,16,c)+slice(20,24,3.4,a)+slice(26,31,3.4,a)+G(P)+`<path d="M10 9h24" stroke="rgba(255,255,255,.92)" stroke-width="2.4" stroke-linecap="round"/>`},
+cup:(c,a)=>{const P="M10 11h24l-2 28a3 3 0 0 1-3 2.5H15a3 3 0 0 1-3-2.5z";return ST("M33 16h3a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-3.5",3)+`<path d="${P}" fill="${c}"/><path d="M13 16h18" stroke="rgba(255,255,255,.4)" stroke-width="2"/>`+G(P).replace('rgba(255,255,255,.1)','none')+`<path d="M10 4a8 8 0 0 1 16 0z" fill="${a}" stroke="rgba(255,255,255,.8)" stroke-width="1" transform="translate(5 5)"/>`}
+};
+const dsvg=(k,c,a)=>`<svg viewBox="0 0 48 48">${(IC[k]||IC.highball)(c,a)}</svg>`;
+const CATS=['Bier','Wein & Sekt','Cocktails','Longdrinks','Shots','Eimer & Party','Alkoholfrei','Eigene'];
+const BASE=[
+['Bier','Kölsch Stange (0,2 l)',200,4.8,'stange','#f2c230','#fff7df'],
+['Bier','Pils klein (0,3 l)',300,4.9,'pils','#f5b82e','#fff7df'],
+['Bier','Pils (0,5 l)',500,4.9,'pils','#f5b82e','#fff7df'],
+['Bier','Helles (0,5 l)',500,5,'mug','#f7c948','#fff7df'],
+['Bier','Weizen (0,5 l)',500,5.4,'weizen','#e8a317','#fff3d1'],
+['Bier','Dunkles Weizen (0,5 l)',500,5.3,'weizen','#8a4a16','#f3dcb0'],
+['Bier','Radler (0,5 l)',500,2.5,'mug','#f2dc6b','#fffbe6'],
+['Bier','Bierflasche (0,33 l)',330,5,'bottle','#c98a1a','#f3e4b8'],
+['Bier','Dose Bier (0,5 l)',500,5,'can','#e0a82a','#3a86ff'],
+['Bier','Cerveza Jarra (1 l)',1000,5,'jug','#f5b82e','#ffe9a8'],
+['Wein & Sekt','Weißwein (0,2 l)',200,12,'wine','#f2e394','#fff'],
+['Wein & Sekt','Rotwein (0,2 l)',200,13,'wine','#8b1e3f','#fff'],
+['Wein & Sekt','Rosé (0,2 l)',200,12,'wine','#f29bb0','#fff'],
+['Wein & Sekt','Weinschorle (0,25 l)',250,6,'wine','#f2e394','#fff'],
+['Wein & Sekt','Sekt (0,1 l)',100,11,'flute','#f5e6a8','#fff'],
+['Wein & Sekt','Prosecco / Cava (0,1 l)',100,11,'flute','#f0e08c','#fff'],
+['Wein & Sekt','Sangria Glas (0,2 l)',200,8,'spritz','#b3192f','#ff9a2e'],
+['Cocktails','Aperol Spritz (0,25 l)',250,8,'spritz','#ff7a1a','#ff9a2e'],
+['Cocktails','Hugo (0,25 l)',250,7,'spritz','#e4f0a0','#8ee05a'],
+['Cocktails','Lillet Wild Berry (0,25 l)',250,5.5,'spritz','#d1305e','#ff4d8d'],
+['Cocktails','Mojito (0,3 l)',300,8,'highball','#cdeeb4','#52d17a'],
+['Cocktails','Caipirinha (0,3 l)',300,7,'highball','#e3f2a0','#9be15d'],
+['Cocktails','Caipi Vodka (0,3 l)',300,7,'highball','#eef7b8','#9be15d'],
+['Cocktails','Piña Colada (0,3 l)',300,7,'hurricane','#f6efc9','#ffd23f'],
+['Cocktails','Tequila Sunrise (0,3 l)',300,6,'hurricane','#ff8a1f','#ff3d5a'],
+['Cocktails','Sex on the Beach (0,3 l)',300,6,'hurricane','#ff6a5c','#ffb347'],
+['Cocktails','Long Island Iced Tea (0,4 l)',400,8,'highball','#c98a3a','#ffe066'],
+['Cocktails','Margarita (0,1 l)',100,20,'martini','#d9f08a','#9be15d'],
+['Cocktails','Cosmopolitan (0,1 l)',100,22,'martini','#ff5c8a','#ff9a2e'],
+['Cocktails','Espresso Martini (0,1 l)',100,24,'martini','#3a2113','#d9b38c'],
+['Longdrinks','Gin Tonic (0,25 l)',250,6.4,'highball','#dff3f7','#9be15d'],
+['Longdrinks','Vodka-Energy (0,3 l)',300,8,'highball','#d6f542','#8affc1'],
+['Longdrinks','Vodka-O (0,3 l)',300,8,'highball','#ffb12e','#ff8a1f'],
+['Longdrinks','Vodka Lemon (0,3 l)',300,8,'highball','#f6f09a','#ffe45e'],
+['Longdrinks','Cuba Libre (0,3 l)',300,8,'highball','#4a2511','#9be15d'],
+['Longdrinks','Whisky Cola (0,3 l)',300,7,'highball','#5a2d12','#9be15d'],
+['Longdrinks','Moscow Mule (0,3 l)',300,6,'cup','#c9753b','#9be15d'],
+['Longdrinks','Rum Cola Bacardi (0,3 l)',300,8,'highball','#5a2d12','#9be15d'],
+['Longdrinks','Jägerbomb (0,25 l)',250,5.6,'highball','#e8f04a','#7a3a14'],
+['Shots','Jägermeister (2 cl)',20,35,'shot','#3a1a0a','none'],
+['Shots','Kurzer / Vodka (2 cl)',20,38,'shot','#cfe9ff','none'],
+['Shots','Tequila (2 cl)',20,38,'shot','#e8b44a','#c9f07a'],
+['Shots','Sambuca (2 cl)',20,38,'shot','#e8f4ff','none'],
+['Shots','Berliner Luft (2 cl)',20,18,'shot','#7de3f0','none'],
+['Shots','Pfeffi (2 cl)',20,18,'shot','#6ee7c0','none'],
+['Shots','Underberg (2 cl)',20,44,'shot','#5a2d12','none'],
+['Shots','Averna (2 cl)',20,29,'shot','#4a2a14','none'],
+['Shots','Hierbas Mallorquinas (2 cl)',20,26,'shot','#b6d36a','none'],
+['Shots','Korn (2 cl)',20,32,'shot','#e6f0ff','none'],
+['Shots','Baileys (4 cl)',40,17,'snifter','#c9a27a','none'],
+['Shots','Whisky (4 cl)',40,40,'snifter','#c1761a','none'],
+['Shots','Rum (4 cl)',40,40,'snifter','#a8561a','none'],
+['Shots','Gin pur (4 cl)',40,40,'snifter','#e6f6ff','none'],
+['Eimer & Party','Sangria-Eimer (1 l)',1000,8,'bucket','#b3192f','#ff9a2e'],
+['Eimer & Party','Cocktail-Eimer (1 l)',1000,10,'bucket','#ff4d8d','#ffd23f'],
+['Eimer & Party','Vodka-Energy-Eimer (1 l)',1000,8,'bucket','#d6f542','#8affc1'],
+['Eimer & Party','Aperol-Eimer (1 l)',1000,8,'bucket','#ff7a1a','#ff9a2e'],
+['Eimer & Party','Sekt-Flasche (0,75 l)',750,11,'bottle','#c8b160','#fff'],
+['Eimer & Party','Weinflasche (0,75 l)',750,12.5,'bottle','#6e1830','#f5e6c8'],
+['Alkoholfrei','Wasser (0,5 l)',500,0,'bottle','#8fd3ff','#eaf8ff'],
+['Alkoholfrei','Sprudelwasser (0,3 l)',300,0,'highball','#bfe9ff','#ffffff'],
+['Alkoholfrei','Cola (0,3 l)',300,0,'highball','#4a2511','#f3e2cf'],
+['Alkoholfrei','Fanta / Orangenlimo (0,3 l)',300,0,'highball','#ff9a1f','#fff0d0'],
+['Alkoholfrei','Sprite / Zitronenlimo (0,3 l)',300,0,'highball','#e8f27a','#ffffff'],
+['Alkoholfrei','Apfelschorle (0,3 l)',300,0,'highball','#f0cf5a','#fff7d6'],
+['Alkoholfrei','Orangensaft (0,2 l)',200,0,'highball','#ffa733','#fff0d0'],
+['Alkoholfrei','Eistee (0,3 l)',300,0,'highball','#d9902f','#fff0d0'],
+['Alkoholfrei','Energy Drink (0,25 l)',250,0,'can','#c8f542','#f4ffd0'],
+['Alkoholfrei','Alkoholfreies Bier (0,5 l)',500,0,'pils','#f5b82e','#fff7df'],
+['Alkoholfrei','Virgin Colada (0,3 l)',300,0,'hurricane','#fff0c7','#ffffff'],
+['Alkoholfrei','Virgin Mojito (0,3 l)',300,0,'highball','#b7f0a0','#eaffdf'],
+['Alkoholfrei','Kaffee (0,2 l)',200,0,'cup','#4b2e1f','#f3e2cf'],
+];
+const BEERP=['Glas kalt ausspülen und schräg (45°) halten.','Bier ohne Hahnberührung einlaufen lassen.','Glas aufrichten, Schaum kurz setzen lassen und nachzapfen, bis die Krone steht.'];
+const R={
+'Kölsch Stange (0,2 l)':['Kölsch-Stange',['0,2 l Kölsch, kalt (6–8 °C)'],['Stange kalt ausspülen.','Glas leicht schräg unter den Hahn halten und zügig einlaufen lassen.','Aufrichten, bis eine feine Schaumkrone steht.']],
+'Pils klein (0,3 l)':['Pilstulpe',['0,3 l Pils, kalt'],BEERP],
+'Pils (0,5 l)':['Pilstulpe',['0,5 l Pils, kalt'],BEERP],
+'Helles (0,5 l)':['Maßkrug / Willibecher',['0,5 l Helles, kalt'],BEERP],
+'Weizen (0,5 l)':['Weizenglas',['0,5 l Weißbier, kalt'],['Weizenglas kalt ausspülen, nicht abtrocknen.','Glas schräg halten, Bier langsam einlaufen lassen und die Flasche dabei drehen.','Rest (ca. 2 cm) in der Flasche aufschwenken, Hefe lösen und oben aufgießen.']],
+'Dunkles Weizen (0,5 l)':['Weizenglas',['0,5 l dunkles Weißbier, kalt'],['Weizenglas kalt ausspülen.','Glas schräg halten, Bier langsam einlaufen lassen.','Rest in der Flasche aufschwenken und oben aufgießen.']],
+'Radler (0,5 l)':['Glaskrug',['0,25 l Bier (Pils oder Helles)','0,25 l Zitronenlimonade (1 : 1)'],['Bier schräg ins Glas einlaufen lassen.','Mit gut gekühlter Zitronenlimonade auffüllen.','Nicht umrühren – sofort servieren.']],
+'Bierflasche (0,33 l)':['Flasche',['0,33 l Bier, kalt'],['Gut gekühlt öffnen und direkt oder im Glas servieren.']],
+'Dose Bier (0,5 l)':['Dose',['0,5 l Bier, kalt'],['Gut gekühlt öffnen. Für mehr Aroma ins Glas gießen.']],
+'Cerveza Jarra (1 l)':['Jarra (1-l-Krug)',['1 l Bier vom Fass, kalt'],['Krug kalt ausspülen.','Schräg unter den Hahn halten und einlaufen lassen.','Aufrichten und Schaumkrone setzen lassen.']],
+'Weißwein (0,2 l)':['Weißweinglas',['0,2 l Weißwein, 8–10 °C'],['Wein gut kühlen.','Glas zu etwa einem Drittel füllen.','Am Stiel halten, damit der Wein kühl bleibt.']],
+'Rotwein (0,2 l)':['Rotweinglas',['0,2 l Rotwein, 16–18 °C'],['Raumtemperatur leicht gekühlt servieren.','Glas zu etwa einem Drittel füllen.','Kurz im Glas atmen lassen.']],
+'Rosé (0,2 l)':['Weinglas',['0,2 l Rosé, 8–10 °C'],['Gut gekühlt servieren.','Glas zu etwa einem Drittel füllen.']],
+'Weinschorle (0,25 l)':['Weinglas / Schorlenglas',['0,125 l Wein (weiß oder rot)','0,125 l Mineralwasser mit Kohlensäure (1 : 1)','Eiswürfel (optional)'],['Wein ins Glas geben.','Mit Mineralwasser auffüllen.','Nach Wunsch Eis dazugeben.']],
+'Sekt (0,1 l)':['Sektflöte',['0,1 l Sekt, 6–8 °C'],['Flasche gut kühlen und vorsichtig öffnen.','Flöte schräg halten und langsam einschenken.']],
+'Prosecco / Cava (0,1 l)':['Sektflöte',['0,1 l Prosecco oder Cava, 6–8 °C'],['Gut gekühlt öffnen.','Flöte schräg halten und langsam einschenken.']],
+'Sangria Glas (0,2 l)':['Weinglas (aus dem Krug)',['Für einen Krug (ca. 4 Gläser):','0,75 l Rotwein (jung, fruchtig)','1 Orange, 1 Zitrone, 1 Apfel in Stücken','2–3 EL Zucker','5 cl Brandy oder Orangenlikör','100 ml Orangensaft, Eis'],['Obst mit Zucker und Brandy in einen Krug geben und 30 Min. ziehen lassen.','Wein und Orangensaft dazugeben, umrühren.','Mindestens 2 Std. kalt stellen, mit Eis servieren. Optional mit Mineralwasser auffüllen.']],
+'Aperol Spritz (0,25 l)':['Weinglas / Tumbler',['9 cl Prosecco','6 cl Aperol','3 cl Sodawasser (3 : 2 : 1)','Eiswürfel','1 Orangenscheibe'],['Glas mit Eis füllen.','Erst Prosecco, dann Aperol eingießen.','Mit einem Schuss Soda auffüllen und einmal kurz umrühren.','Mit Orangenscheibe garnieren.']],
+'Hugo (0,25 l)':['Weinglas',['12 cl Prosecco','2 cl Holunderblütensirup','5 cl Sodawasser','6 Minzblätter, 2 Limettenscheiben','Eiswürfel'],['Minze und Limettenscheiben im Glas leicht andrücken.','Eis dazugeben, Sirup eingießen.','Mit Prosecco und Soda auffüllen, kurz umrühren.']],
+'Lillet Wild Berry (0,25 l)':['Weinglas',['8 cl Lillet Blanc','12 cl Tonic Water','Beeren (Himbeeren, Erdbeeren, Brombeeren)','1 Orangenscheibe, Eiswürfel'],['Glas mit Eis und Beeren füllen.','Lillet eingießen.','Mit Tonic auffüllen und mit Orangenscheibe garnieren.']],
+'Mojito (0,3 l)':['Highball-Glas',['4 cl weißer Rum','3 cl frischer Limettensaft','6 Minzzweige','2 TL weißer Zucker','Sodawasser, Crushed Ice'],['Minze mit Zucker und Limettensaft im Glas leicht andrücken.','Mit einem Schuss Soda und Crushed Ice füllen.','Rum eingießen, mit Soda auffüllen und kurz umrühren.','Mit Minzzweig garnieren.']],
+'Caipirinha (0,3 l)':['Tumbler',['5 cl Cachaça','1 Limette, in 8 Stücke geschnitten','2 TL Rohrzucker','Crushed Ice'],['Limettenstücke mit Zucker im Glas kräftig andrücken.','Mit Crushed Ice auffüllen.','Cachaça darübergeben und umrühren.']],
+'Caipi Vodka (0,3 l)':['Tumbler',['5 cl Vodka','1 Limette, in 8 Stücke geschnitten','2 TL Rohrzucker','Crushed Ice'],['Limettenstücke mit Zucker im Glas kräftig andrücken.','Mit Crushed Ice auffüllen.','Vodka darübergeben und umrühren.']],
+'Piña Colada (0,3 l)':['Hurricane-Glas',['5 cl weißer Rum','3 cl Kokoscreme','5 cl Ananassaft','Crushed Ice, Ananasstück'],['Alle Zutaten mit Eis im Mixer cremig mixen (oder kräftig shaken).','In ein gekühltes Hurricane-Glas füllen.','Mit Ananas garnieren.']],
+'Tequila Sunrise (0,3 l)':['Highball-Glas',['4,5 cl Tequila','9 cl Orangensaft','1,5 cl Grenadine','Eiswürfel'],['Glas mit Eis füllen, Tequila und Orangensaft eingießen.','Grenadine langsam am Glasrand einlaufen lassen – sie sinkt nach unten (Sonnenaufgang).','Nicht umrühren, mit Orangenscheibe garnieren.']],
+'Sex on the Beach (0,3 l)':['Highball-Glas',['4 cl Vodka','2 cl Pfirsichlikör','4 cl Orangensaft','4 cl Cranberrysaft','Eiswürfel'],['Glas mit Eis füllen.','Alle Zutaten dazugeben und kurz umrühren.','Mit Orangenscheibe garnieren.']],
+'Long Island Iced Tea (0,4 l)':['Longdrinkglas',['1,5 cl Gin','1,5 cl Wodka','1,5 cl weißer Rum','1,5 cl Tequila','1,5 cl Triple Sec','2,5 cl Limettensaft','3 cl Zuckersirup','Cola zum Auffüllen'],['Glas mit Eiswürfeln füllen.','Alle Spirituosen, Saft und Sirup hineingeben.','Mit einem Schuss Cola auffüllen und vorsichtig umrühren.','Mit Strohhalm und Zitronenscheibe servieren.']],
+'Margarita (0,1 l)':['Cocktailschale mit Salzrand',['3,5 cl Tequila','2 cl Cointreau','1,5 cl Limettensaft','Salz für den Rand, Eiswürfel'],['Glasrand mit Limette befeuchten und in Salz tauchen.','Alle Zutaten mit Eis im Shaker kräftig schütteln.','In die gekühlte Schale abseihen.']],
+'Cosmopolitan (0,1 l)':['Martiniglas',['4 cl Citron-Wodka','1,5 cl Cointreau','1,5 cl Limettensaft','3 cl Cranberrysaft','Eiswürfel'],['Alle Zutaten mit Eis im Shaker gut schütteln.','In ein gekühltes Martiniglas abseihen.','Mit Limettenscheibe garnieren.']],
+'Espresso Martini (0,1 l)':['Martiniglas',['5 cl Wodka','2 cl Kaffeelikör','3 cl frischer Espresso (abgekühlt)','1 cl Zuckersirup','Eiswürfel, 3 Kaffeebohnen'],['Alles mit viel Eis im Shaker kräftig schütteln, bis der Shaker beschlägt.','In ein gekühltes Martiniglas abseihen.','Mit 3 Kaffeebohnen garnieren (Richtwerte).']],
+'Gin Tonic (0,25 l)':['Tumbler / Ballonglas',['4 cl Gin','12 cl Tonic Water (1 : 3)','Eiswürfel','Limette oder Gurkenscheibe'],['Glas mit viel Eis füllen.','Gin eingießen.','Mit kaltem Tonic auffüllen, einmal vorsichtig umrühren und garnieren.']],
+'Vodka-Energy (0,3 l)':['Longdrinkglas',['6 cl Wodka','ca. 20 cl Energy Drink','Eiswürfel','Zitronenscheibe'],['Glas mit Eis füllen.','Wodka eingießen.','Mit Energy Drink auffüllen und kurz umrühren.']],
+'Vodka-O (0,3 l)':['Longdrinkglas',['6 cl Wodka','ca. 20 cl Orangensaft','Eiswürfel'],['Glas mit Eis füllen.','Wodka eingießen und mit Orangensaft auffüllen.','Kurz umrühren.']],
+'Vodka Lemon (0,3 l)':['Longdrinkglas',['6 cl Wodka','ca. 20 cl Bitter Lemon','Eiswürfel','Zitronenscheibe'],['Glas mit Eis füllen.','Wodka eingießen und mit Bitter Lemon auffüllen.','Kurz umrühren.']],
+'Cuba Libre (0,3 l)':['Highball-Glas',['5 cl weißer Rum','12 cl Cola','1 cl Limettensaft','Eiswürfel, Limettenstück'],['Glas mit Eis füllen.','Rum und Limettensaft eingießen.','Mit Cola auffüllen und umrühren, Limette ins Glas drücken.']],
+'Whisky Cola (0,3 l)':['Longdrinkglas',['5 cl Whisky','ca. 20 cl Cola','Eiswürfel'],['Glas mit Eis füllen.','Whisky eingießen und mit Cola auffüllen.','Kurz umrühren.']],
+'Moscow Mule (0,3 l)':['Kupferbecher',['4,5 cl Wodka','15 cl Ginger Beer','0,5 cl Limettensaft','Eiswürfel, Limettenscheibe'],['Becher mit Eis füllen.','Wodka und Limettensaft eingießen.','Mit kaltem Ginger Beer auffüllen und mit Limette garnieren.']],
+'Rum Cola Bacardi (0,3 l)':['Longdrinkglas',['6 cl Bacardi (weißer Rum)','ca. 20 cl Cola','Eiswürfel','Limettenstück'],['Glas mit Eis füllen.','Bacardi eingießen und mit Cola auffüllen.','Kurz umrühren, Limette dazugeben.']],
+'Jägerbomb (0,25 l)':['Glas + Shotglas',['4 cl Jägermeister','ca. 15 cl Energy Drink'],['Energy Drink ins Glas füllen.','Shotglas mit Jägermeister vorsichtig ins Glas gleiten lassen.','Sofort trinken.']],
+'Jägermeister (2 cl)':['Shotglas',['2 cl Jägermeister, eiskalt (ca. −18 °C)'],['Shotglas aus dem Gefrierfach nehmen.','2 cl einschenken, eiskalt servieren.']],
+'Kurzer / Vodka (2 cl)':['Shotglas',['2 cl Wodka, eiskalt'],['Wodka gut kühlen.','2 cl einschenken und eiskalt servieren.']],
+'Tequila (2 cl)':['Shotglas',['2 cl Tequila','Salz, Zitronen- oder Limettenspalte'],['Salz auf Handrücken oder Glasrand geben.','Salz lecken, Tequila trinken, in die Zitrone beißen.']],
+'Sambuca (2 cl)':['Shotglas',['2 cl Sambuca','3 Kaffeebohnen'],['Sambuca einschenken.','Mit 3 Kaffeebohnen garnieren und gekühlt servieren.']],
+'Berliner Luft (2 cl)':['Shotglas',['2 cl Berliner Luft, eisgekühlt'],['Eiskalt aus dem Gefrierfach einschenken.']],
+'Pfeffi (2 cl)':['Shotglas',['2 cl Pfefferminzlikör, gut gekühlt'],['Gut gekühlt einschenken und servieren.']],
+'Underberg (2 cl)':['Portionsfläschchen',['1 Fläschchen Underberg (2 cl)'],['Fläschchen öffnen und in einem Zug trinken.']],
+'Averna (2 cl)':['Digestifglas',['2 cl Averna','Eis oder Zitronenzeste (optional)'],['Gekühlt oder auf Eis servieren.']],
+'Hierbas Mallorquinas (2 cl)':['Digestifglas',['2 cl Hierbas (mallorquinischer Kräuterlikör)','Eis (optional)'],['Gekühlt oder auf Eis servieren – klassischer Digestif nach dem Essen.']],
+'Korn (2 cl)':['Schnapsglas',['2 cl Korn, eiskalt'],['Gut kühlen, einschenken und servieren.']],
+'Baileys (4 cl)':['Tumbler',['4 cl Baileys','Eiswürfel'],['Eiswürfel ins Glas geben.','Baileys eingießen und kurz schwenken.']],
+'Whisky (4 cl)':['Tumbler / Nosing-Glas',['4 cl Whisky','Eis oder Wasser (optional)'],['Pur oder mit etwas Wasser/Eis servieren.']],
+'Rum (4 cl)':['Tumbler / Snifter',['4 cl Rum','Eis (optional)'],['Pur oder auf Eis servieren.']],
+'Gin pur (4 cl)':['Tumbler',['4 cl Gin','Eis (optional)'],['Gut gekühlt, pur oder auf Eis servieren.']],
+'Sangria-Eimer (1 l)':['Strandeimer mit Strohhalmen',['ca. 0,5 l Rotwein','ca. 0,4 l Orangensaft/Limo und Obststücke','4 cl Brandy','Viel Eis, mehrere Strohhalme'],['Eimer zur Hälfte mit Eis füllen.','Rotwein, Brandy und Obststücke dazugeben.','Mit Orangensaft/Limo auffüllen, umrühren – zum Teilen gedacht.']],
+'Cocktail-Eimer (1 l)':['Strandeimer mit Strohhalmen',['je ca. 8 cl Wodka, Rum und Triple Sec','Fruchtsäfte (Orange, Ananas, Maracuja)','Grenadine, viel Eis'],['Eimer mit Eis füllen.','Spirituosen eingießen.','Mit Säften auffüllen und Grenadine dazugeben – zum Teilen gedacht.']],
+'Vodka-Energy-Eimer (1 l)':['Strandeimer mit Strohhalmen',['ca. 20 cl Wodka','Energy Drink zum Auffüllen','Viel Eis'],['Eimer mit Eis füllen.','Wodka eingießen.','Mit Energy Drink auffüllen und umrühren – zum Teilen gedacht.']],
+'Aperol-Eimer (1 l)':['Strandeimer mit Strohhalmen',['ca. 40 cl Prosecco','ca. 20 cl Aperol','Sodawasser, Orangenscheiben, Eis'],['Eimer mit Eis und Orangenscheiben füllen.','Aperol und Prosecco eingießen.','Mit Soda auffüllen – zum Teilen gedacht.']],
+'Sekt-Flasche (0,75 l)':['Sektflöte',['0,75 l Sekt, 6–8 °C'],['Flasche gut kühlen, vorsichtig öffnen.','Flöten schräg halten und langsam einschenken.']],
+'Weinflasche (0,75 l)':['Weinglas',['0,75 l Wein, passend gekühlt'],['Weißwein 8–10 °C, Rotwein 16–18 °C servieren.','Gläser zu einem Drittel füllen.']]
+};
+UI.clock='<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>';
+
+/* ===================== Hilfsfunktionen ===================== */
+const H=3600e3,MIN=6e4;
+const num=x=>{x=Number(x);return isFinite(x)?x:0};
+const tsOrNull=x=>{x=Number(x);return isFinite(x)&&x>0?x:null};
+const clampN=(v,a,b)=>Math.max(a,Math.min(b,v));
+const newId=()=>'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const f=(x,d=2)=>x.toFixed(d).replace('.',',');
+const plural=(n,a,b)=>n+' '+(n===1?a:b);
+const p2=n=>String(n).padStart(2,'0');
+const toH=s=>{const [a,b]=String(s||'0:0').split(':').map(Number);return (a||0)+(b||0)/60};
+const hhmmOf=ts=>{const d=new Date(ts);return p2(d.getHours())+':'+p2(d.getMinutes())};
+const clock=()=>hhmmOf(Date.now());
+function atClock(hhmm,base){const d=new Date(base),mins=Math.round(toH(hhmm)*60);d.setHours(Math.floor(mins/60),mins%60,0,0);return d}
+/* Uhrzeit → Zeitpunkt, der „ref“ am nächsten liegt (gestern, heute oder morgen) */
+function tsClosest(hhmm,ref){const d=atClock(hhmm,ref);let best=d.getTime();[-1,1].forEach(k=>{const c=new Date(d);c.setDate(c.getDate()+k);if(Math.abs(c-ref)<Math.abs(best-ref))best=c.getTime()});return best}
+/* Uhrzeit → Zeitpunkt, der am nächsten an „jetzt“ liegt (bis 18 Std. zurück, bis 6 Std. voraus) – nur für alte Daten */
+function tsNear(hhmm,ref=Date.now()){const d=atClock(hhmm,ref);if(d-ref>6*H)d.setDate(d.getDate()-1);else if(ref-d>=18*H)d.setDate(d.getDate()+1);return d.getTime()}
+
+/* ===== Trip-Tage (ein Tag läuft von DAY_START_H bis DAY_START_H) ===== */
+const TRIP=CONFIG.TRIP_DAYS.map(([k,l])=>({k,l}));
+const dayKey=ts=>{const d=new Date(ts-CONFIG.DAY_START_H*H);return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())};
+function dayRange(k){const [y,m,d]=k.split('-').map(Number);return [new Date(y,m-1,d,CONFIG.DAY_START_H).getTime(),new Date(y,m-1,d+1,CONFIG.DAY_START_H).getTime()]}
+const todayKey=()=>dayKey(Date.now());
+const tripLabel=k=>(TRIP.find(x=>x.k===k)||{}).l;
+const isTrip=k=>!!tripLabel(k);
+const dayName=k=>tripLabel(k)||(k===todayKey()?'Heute':new Date(dayRange(k)[0]).toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'numeric'}));
+
+/* ===================== Promille-Modell =====================
+   • Alkohol (g) = ml × Vol.-% / 100 × 0,789 (Dichte von Ethanol)
+   • Verteilungsfaktor r: Mittel aus Watson-Formel (Körperwasser) und Seidl-Formel – aus Geschlecht, Gewicht, Größe, Alter
+   • Resorptionsdefizit und Aufnahmegeschwindigkeit hängen vom Mageninhalt ab
+   • Jedes Getränk wird ab der eingetragenen Uhrzeit getrunken (ca. 25 ml/Min., Shots sofort)
+   • Aufnahme ins Blut: Kinetik 1. Ordnung · Abbau: Michaelis-Menten (≈ linear, unter ~0,1 ‰ langsamer)
+   • Simulation in 1-Minuten-Schritten über alle eingetragenen Getränke (auch Restalkohol vom Vortag) */
+const ETH=.789,KM=.05,SIP_ML_MIN=25,SOBER=.005;
+const FOOD=[{n:'Nüchtern',ka:6,def:.10},{n:'Etwas gegessen',ka:3,def:.20},{n:'Gut gegessen',ka:1.5,def:.30}];
+const HAB=[{n:'Selten',b:.12},{n:'Gelegentlich',b:.15},{n:'Regelmäßig',b:.19}];
+const gOf=it=>it.ml*it.abv/100*ETH;
+/* alkoholfrei = bis 0,5 Vol.-% (wie beim alkoholfreien Bier) */
+const isAF=e=>!(e.g>0)||(e.ml>0&&e.g/(e.ml*ETH)*100<=.55);
+function rFactor(p){const W=p.w,Hc=p.h,A=p.age;let tbw,seidl;
+ if(p.sex==='f'){tbw=-2.097+0.1069*Hc+0.2466*W;seidl=0.31223-0.006446*W+0.004466*Hc}
+ else{tbw=2.447-0.09516*A+0.1074*Hc+0.3362*W;seidl=0.31608-0.004821*W+0.004632*Hc}
+ const watson=1.055*tbw/(0.8*W);
+ return clampN((watson+seidl)/2,.45,.95)}
+const wrOf=p=>p.w*rFactor(p);
+const betaOf=p=>(HAB[p.hab]||HAB[1]).b;
+/* Liedtextsicherheit = Partyzeit + Promille.
+   Session = Zeitraum mit Alkohol im Blut (endet, wenn der Wert auf ~0 bzw. unter 5 % des Höchstwerts fällt).
+   Die Partyzeit läuft vom ersten Getränk bis TAIL_MIN nach dem letzten Getränk der Session.
+   Danach schrumpfen die Zeit-Punkte im selben Verhältnis wie der Promillewert → nach der Party sinkt die Liedtextsicherheit nur noch. */
+const LY=CONFIG.LYRIC||{},LY_T=clampN(LY.TIME_SHARE!=null?num(LY.TIME_SHARE):.6,0,1),LY_FULL=Math.max(.5,num(LY.TIME_FULL_H)||5)*60,LY_B=Math.max(.1,num(LY.BAC_FULL)||1),LY_TAIL=clampN(LY.TAIL_MIN!=null?num(LY.TAIL_MIN):60,0,600);
+const lyBac=b=>(1-LY_T)*100*Math.min(1,Math.max(0,b)/LY_B);
+/* arr = Promille je Minute, drinks = [[Start-Index, Ende-Index], …] */
+function lyricArrays(arr,drinks){const n=arr.length,ly=new Float32Array(n),pm=new Float32Array(n),ses=[];let st=-1,pk=0,prev=0;
+ for(let i=0;i<n;i++){const b=arr[i];
+  if(st<0){if(b>.001&&b>prev+1e-6){st=i;pk=b}}
+  else{if(b>pk)pk=b;if(b<.001||(b<.05*pk&&b<=prev)){ses.push({a:st,e:i-1,last:-1});st=-1}}
+  ly[i]=lyBac(b);prev=b}
+ if(st>=0)ses.push({a:st,e:n-1,last:-1});
+ drinks.forEach(([ds,de])=>{for(let k=ses.length-1;k>=0;k--)if(ds>=ses[k].a-5){if(ds<=ses[k].e)ses[k].last=Math.max(ses[k].last,de);break}});
+ ses.forEach(({a,e,last})=>{const stop=clampN(last<0?a:last+LY_TAIL,a,e),bS=arr[stop],bE=Math.min(arr[e],bS*.5);
+  for(let i=a;i<=e;i++){const m=Math.min(i,stop)-a+1,tf=LY_T*100*Math.min(1,m/LY_FULL);pm[i]=m;
+   ly[i]+=i<=stop?tf:tf*clampN((arr[i]-bE)/Math.max(bS-bE,1e-6),0,1)}});  /* läuft stufenlos bis 0 am Session-Ende */
+ return {ly,pm}}
+/* ents: [{t (ms), g (Gramm Alkohol), ml, f (Mageninhalt 0–2)}] · wr = Gewicht × r · beta = Abbau ‰/h
+   o: Varianten für Schwankungsbereich / vorsichtige Rechnung */
+function simulate(ents,wr,beta,o={}){
+ ents=ents.filter(e=>e.g>0&&e.t>0).sort((a,b)=>a.t-b.t);
+ if(!ents.length||!(wr>0))return null;
+ const cut=ents[ents.length-1].t-7*24*H;ents=ents.filter(e=>e.t>=cut);
+ const dtH=1/60,t0=Math.floor(ents[0].t/MIN)*MIN,W=wr*(o.wrMul||1),B=o.beta||beta,vmax=B*(KM+.8)/.8;
+ const kaS=FOOD.map(x=>1-Math.exp(-x.ka*dtH));
+ let last=0;const plan=ents.map(e=>{const fi=FOOD[e.f]?e.f:1;
+  const def=o.defAll!=null?o.defAll:clampN(FOOD[fi].def+(o.defShift||0),0,.6);
+  const s=(e.t-t0)/MIN,D=clampN((e.ml||0)/SIP_ML_MIN,0,45);last=Math.max(last,Math.ceil(s+D)+1);
+  return {fi,ge:e.g*(1-def),s,D}});
+ const inT=[0,1,2].map(()=>new Float64Array(last+2));
+ plan.forEach(({fi,ge,s,D})=>{if(D<1){inT[fi][Math.floor(s)]+=ge;return}
+  for(let j=Math.floor(s);j<s+D;j++){const ov=Math.min(j+1,s+D)-Math.max(j,s);if(ov>0)inT[fi][j]+=ge*ov/D}});
+ const arr=[],G=[0,0,0];let C=0;
+ for(let i=0;i<last+48*60;i++){let ab=0;
+  for(let p=0;p<3;p++){if(i<inT[p].length)G[p]+=inT[p][i];const a=G[p]*kaS[p];G[p]-=a;ab+=a}
+  C+=ab/W;if(C>0)C=Math.max(0,C-vmax*C/(KM+C)*dtH);
+  arr.push(C);
+  if(i>last&&C<1e-4&&G[0]+G[1]+G[2]<.05)break}
+ return mkSim(t0,Float32Array.from(arr),plan.map(p=>[Math.floor(p.s),Math.max(Math.floor(p.s),Math.ceil(p.s+p.D)-1)]))}
+/* arr[i] = Promille am Ende von Minute i, also zum Zeitpunkt t0 + (i+1) Min. */
+function mkSim(t0,arr,drinks=[]){const n=arr.length,idx=ts=>Math.floor((ts-t0)/MIN)-1,L=lyricArrays(arr,drinks);
+ const ip=(A,ts)=>{const x=(ts-t0)/MIN-1;if(x<=-1||x>=n)return 0;if(x<0)return A[0]*(x+1);const i=Math.floor(x);return i>=n-1?A[n-1]:A[i]+(A[i+1]-A[i])*(x-i)};
+ const pk=(A,a,b)=>{let v=0,t=a;const i0=Math.max(0,idx(a)+1),i1=Math.min(n-1,idx(b));for(let i=i0;i<=i1;i++)if(A[i]>v){v=A[i];t=t0+(i+1)*MIN}return {v,t}};
+ return {t0,arr,end:t0+(n+1)*MIN,
+  at:ts=>ip(arr,ts),lyAt:ts=>ip(L.ly,ts),
+  partyMin(ts){const i=idx(ts);return i>=0&&i<n?L.pm[i]:0},
+  peak:(a,b)=>pk(arr,a,b),lyPeak:(a,b)=>pk(L.ly,a,b),
+  lastAbove(th){for(let i=n-1;i>=0;i--)if(arr[i]>th)return t0+(i+2)*MIN;return null},
+  zeroBefore(ts){let i=Math.min(n-1,idx(ts));while(i>=0&&arr[i]>.001)i--;return t0+(i+1)*MIN}}}
+const bacAt=(sim,ts)=>sim?sim.at(ts):0;
+const lyAt=(sim,ts)=>sim?sim.lyAt(ts):0;
+/* Tageswerte: alkoholische Getränke, Gramm, Höchstwerte + alkoholfreie Getränke (Anzahl, ml) */
+function dayStats(ents,sim,k,now){const [a,b]=dayRange(k),d=ents.filter(e=>e.t>=a&&e.t<b),af=d.filter(isAF),first=d.find(e=>e.g>0);
+ const n=d.length-af.length,g=d.reduce((q,e)=>q+e.g,0);let peak=0,ly=0;
+ if(first&&sim){const end=Math.min(b,now);if(end>first.t){peak=sim.peak(first.t,end).v;ly=sim.lyPeak(first.t,end).v}}
+ return {n,g,peak,ly,af:af.length,afMl:af.reduce((q,e)=>q+(e.ml||0),0)}}
+
+/* ===================== Zustand ===================== */
+let items=BASE.map(b=>({cat:b[0],name:b[1],ml:b[2],abv:b[3],ic:b[4],col:b[5],acc:b[6]}));
+let log=[];            /* jedes Getränk mit Uhrzeit: {id,t,k,n,g,ml} */
+let prof={sex:'m',w:80,h:180,age:25,hab:1,set:false};
+let food={};           /* Mageninhalt pro Trip-Tag: {"2026-12-18":1} */
+let cfg={hidden:[]};
+let filterCat='Alle',query='',started=false,lastDay='',PREVIEW=false;
+const keyOf=it=>it.id||it.name;
+const foodOf=ts=>{const v=food[dayKey(ts)];return v===0||v===1||v===2?v:1};
+const allEnts=()=>log.map(e=>({t:e.t,g:e.g,ml:e.ml,f:foodOf(e.t)}));
+const simEnts=()=>allEnts().filter(e=>e.g>0);
+const manualNow=()=>!!$('now').dataset.m;
+const inspectTs=()=>manualNow()?tsClosest($('now').value||clock(),Date.now()):Date.now();
+let _simKey='',_sims={};
+function mySims(){const ents=simEnts(),wr=wrOf(prof),b=betaOf(prof),key=JSON.stringify([ents,wr,b]);
+ if(key===_simKey)return _sims;_simKey=key;
+ _sims={main:simulate(ents,wr,b),
+  hi:simulate(ents,wr,b,{defShift:-.05,beta:Math.max(.08,b-.03),wrMul:.95}),
+  lo:simulate(ents,wr,b,{defShift:.05,beta:b+.03,wrMul:1.05}),
+  safe:simulate(ents,wr,b,{defAll:.10,beta:Math.min(b,.10)})};
+ return _sims}
+
+/* ===================== Einstellungen (Admin) ===================== */
+function loadCfg(){try{const c=JSON.parse(localStorage.getItem('m27a')||'null');if(c&&Array.isArray(c.hidden))cfg.hidden=c.hidden.filter(x=>typeof x==='string')}catch(e){}}
+function saveCfg(){try{localStorage.setItem('m27a',JSON.stringify(cfg))}catch(e){}}
+function applyInfo(){
+$('infoc').innerHTML=`<b>So rechnet die App:</b> Alkohol (g) = ml × Vol.-% × 0,789. Der Verteilungsfaktor r kommt aus Geschlecht, Gewicht, Größe und Alter (Mittel aus Watson- und Seidl-Formel). Resorptionsdefizit nach Mageninhalt: nüchtern 10 %, etwas gegessen 20 %, gut gegessen 30 %. Jedes Getränk wird ab der eingetragenen Uhrzeit getrunken (ca. 25 ml pro Minute, Shots sofort) und je nach Mageninhalt schneller oder langsamer ins Blut aufgenommen (Halbwertszeit ca. 7 / 14 / 28 Min.). Abbau je nach Trinkgewohnheit 0,12 / 0,15 / 0,19 ‰ pro Stunde, unter ca. 0,1 ‰ etwas langsamer. Restalkohol vom Vortag wird mitgerechnet.<br><b>Typische Schwankung:</b> So weit kann der echte Wert bei gleichen Angaben von Mensch zu Mensch abweichen. <b>„sicher“</b> rechnet mit langsamem Abbau (0,10 ‰/h) und wenig Defizit.<br><b>Liedtextsicherheit:</b> ${Math.round(LY_T*100)} % der Punkte kommen aus der Partyzeit (ab deinem ersten Getränk, volle Punkte nach ${f(LY_FULL/60,LY_FULL%60?1:0)} Std.), ${Math.round((1-LY_T)*100)} % aus dem Promillewert (volle Punkte ab ${f(LY_B,1)} ‰). Wer länger dabei ist, hat die Lieder öfter gehört – so holen auch Größere auf. Die Partyzeit läuft bis ${LY_TAIL} Min. nach deinem letzten Getränk, danach sinkt die Liedtextsicherheit zusammen mit dem Promillewert – nüchtern bist du wieder bei 0 %.<br>Nur eine Schätzung, kein Ersatz für einen Alkoholtest – nach Alkohol nicht fahren.`;
+$('boardInfo').textContent=`Jeder Tag läuft von ${CONFIG.DAY_START_H} bis ${CONFIG.DAY_START_H} Uhr – Freitagnacht um 3 Uhr zählt also noch zum Freitag. Promille und Liedtextsicherheit werden für alle mit demselben Modell aus den eingetragenen Getränken berechnet. Alle mit dem Link sehen Namen und Werte.`}
+
+/* ===================== Getränkekarte ===================== */
+const vis=it=>!cfg.hidden.includes(it.name);
+function countsToday(){const [a,b]=dayRange(todayKey()),m=new Map();log.forEach(e=>{if(e.t>=a&&e.t<b)m.set(e.k,(m.get(e.k)||0)+1)});return m}
+function renderChips(){const cats=['Alle',...CATS.filter(c=>items.some(i=>i.cat===c&&vis(i)))];
+if(!cats.includes(filterCat))filterCat='Alle';
+$('chips').innerHTML=cats.map(c=>`<button class="chip${c===filterCat?' on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filterCat=b.dataset.c;renderChips();renderList()})}
+function renderList(){const q=norm(query.trim()),cm=countsToday();let k=0,h='';
+CATS.forEach(cat=>{if(filterCat!=='Alle'&&filterCat!==cat)return;
+const arr=items.map((it,i)=>[it,i]).filter(([it])=>it.cat===cat&&vis(it)&&norm(it.name).includes(q));
+if(!arr.length)return;h+=`<div class="cat">${esc(cat)}</div>`;
+arr.forEach(([it,i])=>{const n=esc(it.name),c=cm.get(keyOf(it))||0;
+h+=`<div class="drink${c?' has':''}" id="d${i}" style="animation-delay:${Math.min(k++,14)*25}ms"><div class="l"><div class="dic">${dsvg(it.ic,it.col,it.acc)}</div><div><div class="nm">${n}</div><small>${it.custom?it.ml+' ml · ':''}${String(it.abv).replace('.',',')} Vol.-% · ${f(gOf(it),1)} g Alkohol</small>${it.custom?`<button class="rbtn del" onclick="delCustom(${i})" aria-label="${n} löschen">${ic('trash')}Löschen</button>`:`<button class="rbtn" onclick="openR(${i})" aria-label="Rezept für ${n}">${ic('book')}Rezept</button>`}</div></div><div class="ctr"><button onclick="chg(${i},-1)" aria-label="${n}: eins weniger">${ic('minus')}</button><span id="c${i}">${c}</span><button class="p" onclick="chg(${i},1)" aria-label="${n}: eins mehr">${ic('plus')}</button></div></div>`})});
+$('list').innerHTML=h||'<p class="info">Nichts gefunden – füge unten ein eigenes Getränk hinzu.</p>'}
+function openR(i){const it=items[i];if(!it)return;const r=R[it.name]||['Glas',['Zutaten nach Geschmack'],['Gut gekühlt servieren.']];
+$('sheet').className='sheet';
+$('sheet').innerHTML=`<div class="sh-h"><div class="dic">${dsvg(it.ic,it.col,it.acc)}</div><h3>${esc(it.name)}</h3><button class="xbtn" onclick="closeR()" aria-label="Schließen">${ic('x')}</button></div>
+<div class="tags"><span class="tag">${r[0]}</span><span class="tag">${String(it.abv).replace('.',',')} Vol.-%</span><span class="tag">${f(gOf(it),1)} g Alkohol</span></div>
+<h4>Zutaten</h4><ul>${r[1].map((z,k)=>`<li style="animation-delay:${k*40}ms">${z}</li>`).join('')}</ul>
+<h4>Zubereitung</h4><ol>${r[2].map((z,k)=>`<li style="animation-delay:${120+k*60}ms">${z}</li>`).join('')}</ol>
+<div class="sh-n">Richtwerte nach gängigen Standardrezepten (u. a. IBA). Auf Malle werden Drinks oft stärker oder anders gemischt – die Alkoholwerte der App sind Durchschnittswerte.</div>`;
+$('sheet').scrollTop=0;$('ov').classList.add('on')}
+function closeR(){$('ov').classList.remove('on')}
+
+/* + / − : + trägt das Getränk mit der aktuellen Uhrzeit ein, − entfernt den letzten Eintrag von heute */
+function chg(i,n){const it=items[i];if(!it)return;const k=keyOf(it),t=todayKey();
+if(n>0)log.push({id:newId(),t:Date.now(),k,n:it.name,g:Math.round(gOf(it)*100)/100,ml:it.ml});
+else{let j=-1;for(let q=log.length-1;q>=0;q--)if(log[q].k===k&&dayKey(log[q].t)===t){j=q;break}if(j<0)return;log.splice(j,1)}
+const c=countsToday().get(k)||0,s=$('c'+i);
+if(s){s.textContent=c;s.classList.remove('pop');void s.offsetWidth;s.classList.add('pop');$('d'+i).classList.toggle('has',c>0)}
+renderLog();calc()}
+const snapshot=()=>JSON.stringify(payload());
+function restore(snap){applyData(JSON.parse(snap));renderChips();renderList();renderLog();calc()}
+function resetDay(){const [a,b]=dayRange(todayKey()),n=log.filter(e=>e.t>=a&&e.t<b).length;
+if(!n){toast('Heute ist noch nichts eingetragen.');return}
+const snap=snapshot();log=log.filter(e=>!(e.t>=a&&e.t<b));delete $('now').dataset.m;
+renderList();renderLog();calc();toast(`${dayName(todayKey())}: ${plural(n,'Eintrag','Einträge')} gelöscht.`,()=>restore(snap))}
+function addCustom(){let n=$('cn').value.trim().replace(/\s+/g,' ').slice(0,40)||'Eigenes Getränk';
+const rawMl=String($('cm').value).trim(),rawAb=String($('ca').value).trim().replace(',','.'),ml=+rawMl,ab=+rawAb;
+if(!rawMl||!rawAb||!(ml>0&&ml<=5000)||!(ab>=0&&ab<=96)){toast('Bitte eine gültige Menge (1–5000 ml) und 0–96 Vol.-% eingeben.');return}
+const taken=new Set(items.map(i=>i.name.toLowerCase()));const base=n;let k=2;while(taken.has(n.toLowerCase()))n=`${base} (${k++})`;
+items.push({cat:'Eigene',name:n,ml,abv:ab,ic:'highball',col:'#8ab4ff',acc:'#ffffff',custom:1,id:newId()});
+$('cn').value='';filterCat='Eigene';renderChips();renderList();save();toast(`„${n}“ wurde hinzugefügt.`)}
+function delCustom(i){const it=items[i];if(!it||!it.custom)return;const snap=snapshot();
+items.splice(i,1);renderChips();renderList();save();toast(`„${it.name}“ wurde von der Karte gelöscht.`,()=>restore(snap))}
+
+/* ===================== Verlauf (Uhrzeiten bearbeiten) ===================== */
+function renderLog(){const t=todayKey(),[a,b]=dayRange(t),today=log.filter(e=>e.t>=a&&e.t<b).reverse();
+$('logH').textContent='Verlauf '+(isTrip(t)?tripLabel(t):'heute');
+$('logList').innerHTML=today.length?today.map(e=>`<div class="lrow"><input type="time" value="${hhmmOf(e.t)}" data-id="${e.id}" aria-label="Uhrzeit für ${esc(e.n)}"><span class="ln">${esc(e.n)}</span><small>${e.g>0?f(e.g,1)+' g':'alkoholfrei'}</small><button class="lx" data-del="${e.id}" aria-label="${esc(e.n)} löschen">${ic('x')}</button></div>`).join(''):'<div class="empty">Heute noch nichts eingetragen.</div>';
+const keys=[...new Set(log.map(e=>dayKey(e.t)))].filter(k=>k<t).sort().reverse().slice(0,6);
+$('logPast').innerHTML=keys.map(k=>{const d=log.filter(e=>dayKey(e.t)===k),af=d.filter(isAF).length;return `<div class="pastday"><span>${esc(dayName(k))}</span><span>${plural(d.length-af,'Getränk','Getränke')} · ${Math.round(d.reduce((q,e)=>q+e.g,0))} g${af?` · 💧 ${af}`:''}</span></div>`}).join('');
+$('logList').querySelectorAll('input[type=time]').forEach(inp=>{inp.onchange=()=>editTime(inp);inp.onblur=()=>setTimeout(renderLog,0)});
+$('logList').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>delEntry(b.dataset.del))}
+function editTime(inp){const e=log.find(x=>x.id===inp.dataset.id);if(!e||!inp.value)return;
+const nt=tsClosest(inp.value,e.t);
+if(nt>Date.now()+MIN){toast('Diese Uhrzeit liegt in der Zukunft.');inp.value=hhmmOf(e.t);return}
+const before=dayKey(e.t);e.t=nt;log.sort((a,b)=>a.t-b.t);
+if(dayKey(nt)!==before)toast(`„${e.n}“ zählt jetzt zu ${dayName(dayKey(nt))}.`);
+renderList();calc()}
+function delEntry(id){const e=log.find(x=>x.id===id);if(!e)return;const snap=snapshot();
+log=log.filter(x=>x.id!==id);renderList();renderLog();calc();toast(`„${e.n}“ (${hhmmOf(e.t)}) gelöscht.`,()=>restore(snap))}
+
+/* ===================== Navigation ===================== */
+function go(t){document.querySelectorAll('nav button').forEach(x=>{const on=x.dataset.t===t;x.classList.toggle('on',on);if(on)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
+document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id===t));
+window.scrollTo(0,0);if(t==='chart')drawKey='';calc()}
+function liveNow(){delete $('now').dataset.m;calc()}
+
+/* ===================== Profil ===================== */
+function fillFood(){const v=foodOf(Date.now());document.querySelectorAll('#foodseg button').forEach(b=>b.classList.toggle('on',+b.dataset.v===v))}
+function fillProfUI(){$('w').value=prof.w;$('hgt').value=prof.h;$('age').value=prof.age;
+document.querySelectorAll('#sexseg button').forEach(b=>b.classList.toggle('on',b.dataset.v===prof.sex));
+document.querySelectorAll('#habseg button').forEach(b=>b.classList.toggle('on',+b.dataset.v===prof.hab));fillFood()}
+function readProf(){prof.w=clampN(num($('w').value)||80,30,250);prof.h=clampN(num($('hgt').value)||180,120,230);prof.age=clampN(num($('age').value)||25,16,99);prof.set=true;calc()}
+
+/* ===================== Berechnen & Anzeigen ===================== */
+const level=p=>p<=0?'':p<20?'Nur Refrain-Summen':p<45?'Erste Strophe sitzt':p<75?'Refrain laut mitgrölen':p<100?'Fast textsicher':'Ballermann-Profi: 100 % textsicher';
+let anim={};
+function tween(key,to,cb){const from=anim[key]??0;const t0=performance.now();cancelAnimationFrame(anim[key+'r']);
+const step=t=>{const p=Math.min(1,(t-t0)/800),e=1-Math.pow(1-p,3);const v=from+(to-from)*e;anim[key]=v;cb(v);if(p<1)anim[key+'r']=requestAnimationFrame(step)};anim[key+'r']=requestAnimationFrame(step)}
+const colOf=b=>b<.3?'#2ee59d':b<.5?'#ffd23f':b<1.1?'#ff8a3d':'#ff4d5e';
+function trendText(m,bn,now){if(!m||bn<=.005)return '';
+const pk=m.peak(now,m.end);
+if(pk.v>bn+.01)return `Steigt noch – Höchstwert ca. ${f(pk.v)} ‰ um ${hhmmOf(pk.t)}`;
+const t05=m.lastAbove(.5),tS=m.lastAbove(SOBER),p=[];
+if(bn>.5&&t05)p.push(`Unter 0,5 ‰ ab ca. ${hhmmOf(t05)}`);
+if(tS)p.push(`${p.length?'nüchtern':'Nüchtern'} ab ca. ${hhmmOf(tS)}`);
+return p.join(' · ')}
+/* „Partyzeit 2:15 Std. · Zeit 27 + Promille 13“ */
+function splitText(m,ts,b,ly){if(!m||ly<.5)return '';const pm=Math.round(m.partyMin(ts)),bp=Math.round(lyBac(b)),tp=Math.max(0,Math.round(ly)-bp);
+return `${pm?`Partyzeit ${Math.floor(pm/60)}:${p2(pm%60)} Std. · `:''}Zeit ${tp} + Promille ${bp}`}
+const liters=ml=>ml>=1000?f(ml/1000,1)+' l':Math.round(ml)+' ml';
+function histLine(ents,m,now,ds){const out=[],tk=todayKey();
+if(ds.n)out.push(`${isTrip(tk)?tripLabel(tk):'Heute'}: ${plural(ds.n,'Getränk','Getränke')} · Spitze ${f(ds.peak)} ‰`);
+if(ds.af)out.push(`💧 Alkoholfrei: ${plural(ds.af,'Getränk','Getränke')} · ${liters(ds.afMl)}`);
+let tot=0,any=false;const parts=TRIP.map(x=>{const s=dayStats(ents,m,x.k,now);tot+=s.n;if(s.n)any=true;return `${x.l.slice(0,2)} ${s.n||'–'}`});
+if(any)out.push(`${parts.join(' · ')} · Trip: ${plural(tot,'Getränk','Getränke')}`);
+return out.map(esc).join('<br>')}
+function calc(){if(!started)return;
+const now=Date.now(),tk=todayKey(),Sx=mySims(),m=Sx.main,ents=allEnts();
+if(tk!==lastDay){lastDay=tk;boardSel=null;renderList();renderLog()}  /* um 6 Uhr springt das Scoreboard auf den neuen Tag */
+if(!manualNow())$('now').value=clock();
+const insp=inspectTs();
+fillFood();
+$('profInfo').innerHTML=`Dein Verteilungsfaktor: <b>r = ${f(rFactor(prof))}</b> · Abbau ca. <b>${f(betaOf(prof))} ‰/h</b>`;
+$('todayH').textContent=isTrip(tk)?tripLabel(tk)+' (heute)':'Heute';
+/* Rechner: Wert zur gewählten Uhrzeit */
+const b=bacAt(m,insp),ly=lyAt(m,insp),col=colOf(b);
+tween('bac',b,v=>$('bac').textContent=f(v)+' ‰');
+tween('sf',ly,v=>{$('safeBig').textContent=Math.round(v)+'%';$('ring').style.strokeDashoffset=540.4*(1-v/100)});
+$('bac').style.color=col;
+const txt=b<.3?'Unter 0,3 ‰':b<.5?'Ab 0,3 ‰ – Vorsicht':b<1.1?'Über 0,5 ‰ – nicht fahren!':'Ab 1,1 ‰ – absolut fahruntüchtig';
+const stEl=$('status');stEl.innerHTML=`<span class="dot"></span>${txt}`;stEl.style.background=col+'26';stEl.style.color=col;
+const lo=bacAt(Sx.lo,insp),hi=bacAt(Sx.hi,insp);
+$('band').textContent=hi>.005?`Typische Schwankung: ${f(lo)} – ${f(hi)} ‰`:'';
+const spI=splitText(m,insp,b,ly);$('lyBand').textContent=spI?'Liedtextsicherheit: '+spI:'';
+const ds=dayStats(ents,m,tk,now);
+$('gr').textContent=Math.round(ds.g)+' g';$('grSub').textContent=isTrip(tk)?tripLabel(tk):'heute';
+const t05=m&&m.lastAbove(.5),tS=m&&m.lastAbove(SOBER),s05=Sx.safe&&Sx.safe.lastAbove(.5),sS=Sx.safe&&Sx.safe.lastAbove(SOBER);
+$('drive').textContent=!m?'–':(!t05||t05<=now)?'sofort':hhmmOf(t05);
+$('driveSafe').textContent=m&&s05&&s05>now?'sicher: '+hhmmOf(s05):'';
+$('sober').textContent=!m?'–':(!tS||tS<=now)?'jetzt':hhmmOf(tS);
+$('soberSafe').textContent=m&&sS&&sS>now?'sicher: '+hhmmOf(sS):'';
+/* Home: Wert von jetzt */
+const bn=bacAt(m,now),ln=lyAt(m,now),cn=colOf(bn);
+setMood(bn);tween('hb',bn,v=>$('hBac').textContent=f(v)+' ‰');$('hBac').style.color=cn;
+tween('hs',ln,v=>{const c=v>=99.5?'#2ee59d':v<34?'#ff4d5e':v<67?'#ff8a3d':'#a3e635';
+$('pie').style.background=`conic-gradient(${c} ${v}%,rgba(255,255,255,.08) 0)`;
+$('pie').style.boxShadow=`0 0 0 8px rgba(255,255,255,.05),0 20px 60px rgba(0,0,0,.5),0 0 60px ${c}55`;
+$('hSafe').textContent=Math.round(v)+' %'});
+$('hLvl').textContent=level(Math.round(ln));$('hSplit').textContent=splitText(m,now,bn,ln);
+$('hSub').textContent=trendText(m,bn,now);
+$('hHint').style.display=ds.n||ds.af||bn>.005?'none':'block';
+$('hHist').innerHTML=histLine(ents,m,now,ds);
+$('profNote').style.display=prof.set?'none':'block';
+/* Getränkekarte */
+const [da,db]=dayRange(tk),nAll=log.filter(e=>e.t>=da&&e.t<db).length;
+$('total').textContent=(isTrip(tk)?tripLabel(tk):'Heute')+': '+plural(nAll,'Getränk','Getränke');
+$('totalg').textContent=Math.round(ds.g)+' g Alkohol';
+$('badge').style.display=nAll?'inline':'none';$('badge').textContent=nAll;
+document.querySelectorAll('.nowlive').forEach(x=>x.style.display=manualNow()?'flex':'none');
+$('now2').value=$('now').value;
+drawAll(Sx,insp);save();schedulePush();renderBoard()}
+
+/* ===================== Speichern / Laden ===================== */
+function payload(){return {v:3,log,custom:items.filter(i=>i.custom),prof,food}}
+function save(){try{localStorage.setItem('m27',JSON.stringify(payload()))}catch(e){}}
+function cleanProf(p,old){const o={sex:'m',w:80,h:180,age:25,hab:1,set:false};
+if(p&&typeof p==='object'){o.sex=p.sex==='f'?'f':'m';o.w=clampN(num(p.w)||80,30,250);o.h=clampN(num(p.h)||(o.sex==='f'?167:180),120,230);o.age=clampN(num(p.age)||25,16,99);o.hab=[0,1,2].includes(p.hab)?p.hab:1;o.set=!!p.set}
+else if(old){o.sex=num(old.sex)===0.6?'f':'m';o.w=clampN(num(old.w)||80,30,250);o.h=o.sex==='f'?167:180}
+return o}
+function applyData(d){if(!d||typeof d!=='object')d={};
+items=items.filter(i=>!i.custom);
+(Array.isArray(d.custom)?d.custom:[]).forEach(c=>{if(!c||!c.name)return;const ml=num(c.ml);if(!(ml>0))return;
+ items.push({cat:'Eigene',name:String(c.name).slice(0,40),ml:Math.min(ml,5000),abv:clampN(num(c.abv),0,96),ic:'highball',col:'#8ab4ff',acc:'#ffffff',custom:1,id:typeof c.id==='string'&&/^c[a-z0-9]{1,20}$/.test(c.id)?c.id:newId()})});
+log=[];
+if(Array.isArray(d.log)){log=d.log.filter(e=>e&&typeof e==='object').map(e=>({id:typeof e.id==='string'?e.id.slice(0,24):newId(),t:num(e.t),k:String(e.k||e.n||'').slice(0,60),n:String(e.n||'Getränk').slice(0,40),g:clampN(num(e.g),0,10000),ml:clampN(num(e.ml),0,100000)})).filter(e=>e.t>0)}
+else if(Array.isArray(d.cnt)&&d.cnt.length){/* ältere Versionen: nur Anzahl + Start/Ende → gleichmäßig verteilen */
+ const s=tsOrNull(d.startTs)||tsNear(d.start||'20:00'),e=Math.max(s,tsOrNull(d.lastTs)||(d.last?tsNear(d.last):Date.now()));
+ const list=[];d.cnt.forEach(x=>{if(!Array.isArray(x))return;const it=items.find(i=>keyOf(i)===x[0])||items.find(i=>i.name===x[0]);if(it)for(let j=0;j<Math.min(num(x[1]),200);j++)list.push(it)});
+ list.forEach((it,j)=>log.push({id:newId(),t:Math.round(s+(list.length>1?(e-s)*j/(list.length-1):0)),k:keyOf(it),n:it.name,g:Math.round(gOf(it)*100)/100,ml:it.ml}))}
+log=log.filter(e=>e.t>Date.now()-30*24*H||isTrip(dayKey(e.t))).sort((a,b)=>a.t-b.t).slice(-3000);
+prof=cleanProf(d.prof,d.prof?null:d);
+food={};if(d.food&&typeof d.food==='object')Object.entries(d.food).forEach(([k,v])=>{if(/^\d{4}-\d\d-\d\d$/.test(k)&&[0,1,2].includes(v))food[k]=v});
+fillProfUI()}
+function load(){try{const d=JSON.parse(localStorage.getItem('m27')||'null');if(d)applyData(d)}catch(e){}}
+
+/* ===================== Hinweis-Leiste (Toast) ===================== */
+let toastT=null,toastFn=null;
+function toast(msg,undo){const t=$('toast');$('toastTxt').textContent=msg;toastFn=undo||null;
+$('toastUndo').style.display=undo?'':'none';t.classList.toggle('noundo',!undo);t.classList.add('on');
+clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove('on');toastFn=null},undo?6000:3500)}
+$('toastUndo').onclick=()=>{const fn=toastFn;toastFn=null;$('toast').classList.remove('on');if(fn)fn()};
+
+/* ===================== Name + Scoreboard ===================== */
+let U={};try{U=JSON.parse(localStorage.getItem('m27u')||'{}')||{}}catch(e){U={}}
+if(typeof U.id!=='string'||!/^[a-z0-9]{4,40}$/.test(U.id))U.id=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);
+if(U.share===undefined)U.share=true;
+function saveU(){try{localStorage.setItem('m27u',JSON.stringify(U))}catch(e){}}
+saveU();
+function openName(edit){$('nameIn').value=U.name||'';$('nameErr').textContent='';$('nameCancel').style.display=edit&&U.name?'flex':'none';$('nameov').classList.add('on');setTimeout(()=>$('nameIn').focus(),150)}
+function submitName(){const v=$('nameIn').value.trim().replace(/\s+/g,' ');
+if(v.length<2){$('nameErr').textContent='Bitte mindestens 2 Zeichen eingeben.';return}
+const low=v.toLowerCase();
+const dup=Object.entries(board).some(([id,e])=>id!==U.id&&e&&typeof e.name==='string'&&e.name.toLowerCase()===low);
+if(dup&&$('nameErr').dataset.dup!==low){$('nameErr').dataset.dup=low;$('nameErr').textContent='Den Namen gibt es schon auf dem Scoreboard – nochmal tippen, um ihn trotzdem zu nehmen.';return}
+delete $('nameErr').dataset.dup;
+U.name=v.slice(0,20);saveU();$('nameov').classList.remove('on');updateMe();pushScore(true);renderBoard()}
+$('nameOk').onclick=submitName;
+$('nameIn').addEventListener('keydown',e=>{if(e.key==='Enter')submitName()});
+$('nameCancel').onclick=()=>$('nameov').classList.remove('on');
+function updateMe(){$('meName').textContent=U.name||'–';
+document.querySelectorAll('#shareseg button').forEach(b=>b.classList.toggle('on',(b.dataset.s==='1')===U.share))}
+document.querySelectorAll('#shareseg button').forEach(b=>b.onclick=()=>{U.share=b.dataset.s==='1';saveU();updateMe();if(U.share)pushScore(true);else delScore();renderBoard()});
+
+let board={},mode='drinks',boardSel=null,conn=null,pushT=null,legacy=false,lastPush=0,lastSig='',unsent=false;
+/* Eigener Eintrag: Getränke-Log (Minute, Gramm, ml, Mageninhalt) + Körperwerte → alle rechnen mit demselben Modell.
+   Trip-Tage bleiben immer drin (für die Tages- und Trip-Scoreboards), sonst nur die letzten 2 Tage (Restalkohol). */
+function myEntry(){const now=Date.now(),cut=now-2*24*H;
+return {name:U.name||'',ts:now,wr:Math.round(wrOf(prof)*100)/100,b:betaOf(prof),
+ lg:log.filter(e=>(e.g>0||e.ml>0)&&(e.t>=cut||isTrip(dayKey(e.t)))).map(e=>[Math.round(e.t/MIN),Math.round(e.g*10)/10,Math.round(e.ml),foodOf(e.t)])}}
+/* Falls die Datenbank-Regeln nur das alte Format erlauben */
+function legacyEntry(){const now=Date.now(),[a,b]=dayRange(todayKey()),d=log.filter(e=>e.g>0&&e.t>=a&&e.t<b),g=d.reduce((q,e)=>q+e.g,0);
+const o={name:U.name||'',drinks:d.length,g:Math.round(g*10)/10,W:Math.round(g*.8/wrOf(prof)*1000)/1000,ts:now};if(d.length)o.t0=d[0].t;return o}
+function schedulePush(){clearTimeout(pushT);pushT=setTimeout(()=>pushScore(false),1500)}
+/* Gesendet wird nur bei Änderungen – sonst alle 15 Min. ein winziges Lebenszeichen (nur die Uhrzeit). Spart Datenvolumen. */
+/* fetch mit Zeitlimit – bei schlechtem Netz hängt eine Anfrage sonst minutenlang */
+function fetchT(url,opt={},ms=15000){const ac=window.AbortController?new AbortController():null,t=ac?setTimeout(()=>ac.abort(),ms):0;
+ return fetch(url,ac?{...opt,signal:ac.signal}:opt).finally(()=>clearTimeout(t))}
+let pushing=false,pushAgain=false;
+function pushScore(force){if(!CONFIG.DB_URL||!U.name||!U.share)return;clearTimeout(pushT);
+if(pushing){pushAgain=true;return}   /* immer nur eine Sendung gleichzeitig – sonst könnte eine ältere die neuere überholen */
+const body=legacy?legacyEntry():myEntry(),sig=JSON.stringify({...body,ts:0}),same=sig===lastSig;
+if(!force&&same&&Date.now()-lastPush<15*60e3)return;
+const beat=!force&&same&&!legacy;pushing=true;
+fetchT(`${CONFIG.DB_URL}/scores/${U.id}${beat?'/ts':''}.json`,{method:'PUT',body:JSON.stringify(beat?body.ts:body)}).then(r=>{
+ if(r.ok){lastSig=sig;lastPush=Date.now();if(unsent){unsent=false;renderBoard()}setConn(true);if(!U.share)delScore();return}
+ if(beat){lastSig='';pushAgain=true;return}
+ if(!legacy&&(r.status===400||r.status===401||r.status===403)){legacy=true;renderBoard();pushAgain=true;return}
+ throw new Error('HTTP '+r.status)}).catch(()=>{setConn(false);if(!unsent){unsent=true;renderBoard()}})
+ .finally(()=>{pushing=false;if(pushAgain){pushAgain=false;pushScore(false)}})}
+function delScore(){lastSig='';if(!CONFIG.DB_URL)return;fetchT(`${CONFIG.DB_URL}/scores/${U.id}.json`,{method:'DELETE'}).catch(()=>{})}
+function setConn(v){conn=v;const l=$('live');l.className='live '+(v?'on':'off');
+const st=!boardAt?'':Date.now()-boardAt>20*H?new Date(boardAt).toLocaleDateString('de-DE',{weekday:'short'})+' '+hhmmOf(boardAt):hhmmOf(boardAt);
+$('liveTxt').textContent=!CONFIG.DB_URL?'nicht verbunden':v?'live':v===null?'verbinde …':'offline'+(st?' · Stand '+st:'')}
+/* Letzten Stand der Rangliste auf dem Handy merken – ohne Netz sieht man dann nicht nur sich selbst */
+let boardAt=0,bsT=null;
+function saveBoard(){boardAt=Date.now();clearTimeout(bsT);bsT=setTimeout(()=>{try{localStorage.setItem('m27b',JSON.stringify({at:boardAt,board}))}catch(e){}},2000)}
+function loadBoard(){try{const c=JSON.parse(localStorage.getItem('m27b')||'null');if(c&&c.board&&typeof c.board==='object'){board=c.board;boardAt=num(c.at)}}catch(e){}}
+function apply(path,data,merge){
+if(path==='/'){board=merge?Object.assign(board,data||{}):(data||{})}
+else{const p=path.split('/').filter(Boolean);const id=p[0];
+if(p.length===1){if(data===null)delete board[id];else board[id]=merge?Object.assign(board[id]||{},data):data}
+else if(p.length===2){board[id]=board[id]||{};if(data===null)delete board[id][p[1]];else board[id][p[1]]=data}
+else{poll(true);return}}
+saveBoard();renderBoard()}
+/* Live-Verbindung (Server-Sent Events der Firebase-REST-API), Abfrage alle 20 s nur als Rückfallebene */
+let es=null,sseLive=false;
+function connect(){if(!CONFIG.DB_URL||!window.EventSource)return;if(es&&es.readyState!==2)return;
+try{es=new EventSource(`${CONFIG.DB_URL}/scores.json`);
+es.addEventListener('put',e=>{try{const d=JSON.parse(e.data);apply(d.path,d.data,false)}catch(x){}});
+es.addEventListener('patch',e=>{try{const d=JSON.parse(e.data);apply(d.path,d.data,true)}catch(x){}});
+es.addEventListener('cancel',()=>{sseLive=false;setConn(false);es.close()});
+es.onopen=()=>{sseLive=true;setConn(true)};
+es.onerror=()=>{sseLive=false;setConn(false)}}catch(e){setConn(false)}}
+let polling=false;
+function poll(force){if(!CONFIG.DB_URL||(sseLive&&!force)||polling)return;polling=true;fetchT(`${CONFIG.DB_URL}/scores.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{board=d&&typeof d==='object'?d:{};saveBoard();setConn(true);renderBoard()}).catch(()=>setConn(false)).finally(()=>{polling=false})}
+/* Einträge der anderen: Log auspacken und mit demselben Modell simulieren (zwischengespeichert) */
+const boardCache=new Map();
+function parseEntry(id,e){const sig=JSON.stringify([e.lg,e.wr,e.b]),c=boardCache.get(id);if(c&&c.sig===sig)return c;
+const raw=Array.isArray(e.lg)?e.lg:e.lg&&typeof e.lg==='object'?Object.values(e.lg):[];
+const ents=raw.map(x=>Array.isArray(x)?x:x&&typeof x==='object'?[x[0],x[1],x[2],x[3]]:null).filter(Boolean)
+ .map(x=>({t:num(x[0])*MIN,g:clampN(num(x[1]),0,10000),ml:clampN(num(x[2]),0,100000),f:[0,1,2].includes(x[3])?x[3]:1}))
+ .filter(x=>x.t>0&&(x.g>0||x.ml>0)).sort((a,b)=>a.t-b.t).slice(-1500);
+const r={sig,ents,sim:simulate(ents,clampN(num(e.wr)||56,10,300),clampN(num(e.b)||.15,.05,.4))};boardCache.set(id,r);return r}
+function legacyBac(e,now){const W=num(e.W);if(!(W>0)||!e.t0)return 0;const h=Math.max(0,(now-num(e.t0))/H);return Math.max(0,W*Math.min(1,h/.75)-.15*h)}
+/* „Heute“ gibt es nur zum Testen in der Vorschau – während des Trips ist der aktuelle Tag markiert und vorausgewählt */
+const showToday=t=>!isTrip(t)&&(PREVIEW||!TRIP.length);
+function defaultSel(){const t=todayKey();if(isTrip(t)||showToday(t))return t;return t>TRIP[TRIP.length-1].k?'trip':TRIP[0].k}
+let chipsHtml='';
+function renderDayChips(){const t=todayKey(),days=TRIP.map(x=>x.k);if(showToday(t))days.unshift(t);
+const opts=[...days.map(k=>({k,l:dayName(k)+(k===t?(isTrip(k)?' · heute':' (Test)'):'')})),{k:'trip',l:'Ganzer Trip'}];
+if(!boardSel||!opts.some(o=>o.k===boardSel))boardSel=defaultSel();
+const h=opts.map(o=>`<button class="chip${o.k===boardSel?' on':''}" data-d="${o.k}">${esc(o.l)}</button>`).join('');
+if(h!==chipsHtml){chipsHtml=h;$('daychips').innerHTML=h;$('daychips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{boardSel=b.dataset.d;renderBoard()})}}
+function renderBoard(){
+if(!$('board').classList.contains('on'))return;
+updateMe();setConn(conn);renderDayChips();
+const now=Date.now(),t=todayKey(),sel=boardSel,trip=sel==='trip',live=sel===t,[da]=trip?[0]:dayRange(sel),future=!trip&&da>now;
+const rows=[];
+const add=(id,name,me,P,legacyE)=>{if(future)return;let n=0,g=0,bac=0,ly=0,af=0,afMl=0,ts=me?now:num((board[id]||{}).ts);
+ if(legacyE){if(!live)return;n=num(legacyE.drinks);g=num(legacyE.g);bac=legacyBac(legacyE,now);ly=lyBac(bac)+(bac>.005?LY_T*100*Math.min(1,(now-num(legacyE.t0))/MIN/LY_FULL):0)}
+ else if(trip){TRIP.forEach(x=>{const s=dayStats(P.ents,P.sim,x.k,now);n+=s.n;g+=s.g;af+=s.af;afMl+=s.afMl;bac=Math.max(bac,s.peak);ly=Math.max(ly,s.ly)})}
+ else{const s=dayStats(P.ents,P.sim,sel,now);n=s.n;g=s.g;af=s.af;afMl=s.afMl;bac=live?bacAt(P.sim,now):s.peak;ly=live?lyAt(P.sim,now):s.ly}
+ if(!me&&!(n>0)&&!(af>0)&&!(live&&(bac>.005||now-ts<CONFIG.STALE_H*H)))return;
+ rows.push({id,name:String(name||'?').slice(0,20),me,drinks:n,g,bac,lyric:ly,af,afMl})};
+Object.entries(board).forEach(([id,e])=>{if(id===U.id||!e||typeof e!=='object'||!e.name)return;
+ if(e.lg!=null||e.wr!=null)add(id,e.name,false,parseEntry(id,e));else add(id,e.name,false,null,e)});
+if(U.name&&U.share)add(U.id,U.name,true,{ents:allEnts(),sim:mySims().main});
+const key=['drinks','bac','lyric','af'].includes(mode)?mode:'drinks';
+rows.sort((a,b)=>b[key]-a[key]||(key==='af'?b.afMl-a.afMl:b.g-a.g)||a.name.localeCompare(b.name,'de'));
+const mx=Math.max(...rows.map(x=>x[key]),0.0001),tag=live?'jetzt':'Spitze';
+const val=x=>mode==='af'?`${plural(x.af,'Getränk','Getränke')}<small>${liters(x.afMl)}</small>`:mode==='drinks'?`${plural(x.drinks,'Getränk','Getränke')}<small>${Math.round(x.g)} g Alkohol</small>`:mode==='bac'?`${f(x.bac)} ‰<small>${tag}</small>`:`${Math.round(x.lyric)} %<small>${tag}</small>`;
+$('boardSub').textContent=mode==='af'?`💧 Alkoholfrei-Liga · ${trip?'ganzer Trip zusammengezählt':dayName(sel)+(future?' · startet noch':live?' · live':' · abgeschlossen')} – zählt Wasser, Softdrinks, Kaffee, 0,0-Bier und Virgin-Cocktails`:trip?`Ganzer Trip (${TRIP.map(x=>x.l).join(', ')}) – Getränke zusammengezählt, Promille und Liedtextsicherheit = höchster Wert`:
+ live?`${dayName(sel)} · live – Promille und Liedtextsicherheit von jetzt`:
+ future?`${dayName(sel)} · startet am ${new Date(da).toLocaleDateString('de-DE',{day:'numeric',month:'long'})} um ${CONFIG.DAY_START_H} Uhr`:
+ `${dayName(sel)} · abgeschlossen – Promille und Liedtextsicherheit = Höchstwert des Tages`;
+$('warnbox').innerHTML=!CONFIG.DB_URL?'<div class="warn">Das Scoreboard ist noch nicht mit einem Server verbunden. Du siehst nur deinen eigenen Eintrag.</div>':
+ unsent?'<div class="warn">Gerade kein Netz: Deine Getränke sind auf dem Handy gespeichert und werden automatisch nachgeschickt, sobald wieder Verbindung da ist.</div>':
+ legacy?'<div class="warn">Scoreboard eingeschränkt: Die Firebase-Regeln erlauben das neue Format noch nicht. Bitte database.rules.json in der Firebase Console einspielen.</div>':
+ !U.share?'<div class="warn">Du bist gerade versteckt – die anderen sehen dich nicht.</div>':'';
+$('cntTxt').textContent=rows.length+' Teilnehmer';
+$('rank').innerHTML=rows.length?rows.map((x,i)=>`<div class="rk${x.me?' me':''}" style="animation-delay:${Math.min(i,12)*30}ms"><div class="pos p${i<3&&x[key]>0?i+1:0}">${i+1}</div><div class="rn"><b>${esc(x.name)}${x.me?' <span class="you">Du</span>':''}</b><div class="rb"><i style="width:${Math.max(3,x[key]/mx*100)}%"></i></div></div><div class="rv">${val(x)}</div></div>`).join(''):`<div class="empty">${future?'Dieser Tag hat noch nicht angefangen.':'Noch niemand auf dem Scoreboard.'}</div>`}
+document.querySelectorAll('#modechips .chip').forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll('#modechips .chip').forEach(x=>x.classList.toggle('on',x===b));renderBoard()});
+
+/* ===================== Diagramme ===================== */
+function setup(c){const r=c.getBoundingClientRect(),dp=window.devicePixelRatio||1;if(!r.width)return null;c.width=r.width*dp;c.height=r.height*dp;const x=c.getContext('2d');x.scale(dp,dp);return {x,W:r.width,H:r.height}}
+let prog={},drawKey='';
+/* Zeitfenster: ab erstem Getränk des Tages (bzw. Beginn des Restalkohols) bis nüchtern */
+function chartWin(m,insp){const [da,db]=dayRange(dayKey(insp)),d=log.filter(e=>e.g>0&&e.t>=da&&e.t<db);
+let a=d.length?Math.min(d[0].t,insp):insp-H;
+if(m&&m.at(a)>.005)a=Math.max(m.zeroBefore(a),a-18*H);
+const tS=m?m.lastAbove(SOBER):null;let b=Math.min(Math.max(insp,tS||0,a+4*H)+.5*H,a+36*H);
+const Q=15*MIN;return [Math.floor(a/Q)*Q,Math.ceil(b/Q)*Q]}
+function axes(x,W,Hh,a,b,yl){const pl=44,pr=16,pt=16,pb=30;
+x.clearRect(0,0,W,Hh);x.font='11px system-ui';x.fillStyle='#9aa6c7';x.strokeStyle='rgba(255,255,255,.08)';x.lineWidth=1;
+yl.forEach(([lab,p])=>{const y=pt+(Hh-pt-pb)*(1-p);x.beginPath();x.moveTo(pl,y);x.lineTo(W-pr,y);x.stroke();x.textAlign='right';x.fillText(lab,pl-6,y+4)});
+const X=t=>pl+(W-pl-pr)*(t-a)/(b-a),Y=p=>pt+(Hh-pt-pb)*(1-clampN(p,0,1));
+const span=(b-a)/H,st=span>18?4:span>10?3:span>5?2:1,d=new Date(a);d.setMinutes(0,0,0);if(d.getTime()<a)d.setHours(d.getHours()+1);
+while(d.getHours()%st)d.setHours(d.getHours()+1);
+x.textAlign='center';for(;d.getTime()<=b;d.setHours(d.getHours()+st)){const xx=X(d.getTime());if(xx>pl+14&&xx<W-pr-14)x.fillText(hhmmOf(d.getTime()),xx,Hh-10)}
+return {pl,pr,pt,pb,X,Y}}
+function curve(x,ax,pts,col,fill){if(pts.length<2)return;const g=x.createLinearGradient(0,ax.pt,0,ax.Y(0));g.addColorStop(0,fill);g.addColorStop(1,'rgba(0,0,0,0)');
+const path=()=>{x.beginPath();pts.forEach(([t,v],i)=>i?x.lineTo(ax.X(t),ax.Y(v)):x.moveTo(ax.X(t),ax.Y(v)))};
+path();x.lineTo(ax.X(pts[pts.length-1][0]),ax.Y(0));x.lineTo(ax.X(pts[0][0]),ax.Y(0));x.closePath();x.fillStyle=g;x.fill();
+path();x.strokeStyle=col;x.lineWidth=3;x.lineJoin='round';x.shadowColor=col;x.shadowBlur=12;x.stroke();x.shadowBlur=0}
+function marker(x,ax,Hh,tt){x.strokeStyle='rgba(255,255,255,.85)';x.setLineDash([4,4]);x.lineWidth=1.5;x.beginPath();x.moveTo(ax.X(tt),ax.pt);x.lineTo(ax.X(tt),Hh-ax.pb);x.stroke();x.setLineDash([])}
+function drinkTicks(x,ax,a,b){x.fillStyle='rgba(255,255,255,.8)';log.forEach(e=>{if(e.g>0&&e.t>=a&&e.t<=b){x.beginPath();x.arc(ax.X(e.t),ax.Y(0)-5,3.5,0,7);x.fill()}})}
+function label(x,ax,W,tt,yv,text){x.font='bold 13px system-ui';x.fillStyle='#fff';const right=ax.X(tt)>W-120;x.textAlign=right?'right':'left';x.fillText(text,ax.X(tt)+(right?-10:10),Math.max(14,ax.Y(yv)-10))}
+/* Animiert nur, wenn sich die Daten geändert haben – sonst einfach neu zeichnen */
+function drawAll(Sx,insp){if(!$('chart').classList.contains('on'))return;
+cancelAnimationFrame(prog.r);
+const win=chartWin(Sx.main,insp),key=_simKey+'|'+win[0],draw=e=>{drawLyric(Sx.main,insp,e,win);drawBac(Sx,insp,e,win)};
+if(key===drawKey){draw(1);return}
+drawKey=key;const t0=performance.now();
+const run=t=>{const p=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-p,3);draw(e);if(p<1)prog.r=requestAnimationFrame(run)};prog.r=requestAnimationFrame(run)}
+function drawLyric(m,insp,e,[a,b]){const c=setup($('cv1'));if(!c)return;const {x,W,H:Hh}=c;
+const ax=axes(x,W,Hh,a,b,[0,25,50,75,100].map(v=>[v+'%',v/100]));
+const N=240,lim=a+(b-a)*e,pts=[];for(let i=0;i<=N;i++){const t=a+(b-a)*i/N;if(t>lim)break;pts.push([t,lyAt(m,t)/100])}
+curve(x,ax,pts,'#c084fc','rgba(192,132,252,.45)');drinkTicks(x,ax,a,b);
+const tt=clampN(insp,a,b),bv=bacAt(m,tt),v=lyAt(m,tt);marker(x,ax,Hh,tt);
+x.fillStyle='#fff';x.beginPath();x.arc(ax.X(tt),ax.Y(v/100),6,0,7);x.fill();label(x,ax,W,tt,v/100,Math.round(v)+'% · '+hhmmOf(tt));
+const pk=m?m.lyPeak(a,b):{v:0},sp=splitText(m,tt,bv,v);
+$('sfNote').textContent=m?`Um ${hhmmOf(tt)} sitzen ${Math.round(v)} % der Malle-Lyrics (${f(bv)} ‰${sp?' · '+sp:''}). ${Math.round(LY_T*100)} % der Punkte kommen aus der Partyzeit, ${Math.round((1-LY_T)*100)} % aus dem Promillewert – beim Ausnüchtern sinkt beides wieder.${pk.v>=.5?` Höchstwert: ${Math.round(pk.v)} % um ${hhmmOf(pk.t)}.`:''}`:'Noch keine alkoholischen Getränke – die Liedtextsicherheit startet mit deinem ersten Drink.'}
+function drawBac(Sx,insp,e,[a,b]){const c=setup($('cv2'));if(!c)return;const {x,W,H:Hh}=c,m=Sx.main;
+const pk=m?m.peak(a,b):{v:0,t:a},pkHi=Sx.hi?Sx.hi.peak(a,b).v:0,mx=Math.max(.8,Math.ceil(Math.max(pkHi*1.05,pk.v*1.15)/.4)*.4);
+const ax=axes(x,W,Hh,a,b,[0,1,2,3,4].map(i=>[f(mx*i/4,1)+'‰',i/4]));
+[[.5,'#ff4d5e'],[.3,'#eab308']].forEach(([v,col])=>{x.strokeStyle=col;x.setLineDash([5,4]);x.beginPath();x.moveTo(ax.pl,ax.Y(v/mx));x.lineTo(W-ax.pr,ax.Y(v/mx));x.stroke();x.setLineDash([])});
+const N=240,lim=a+(b-a)*e,ts=[];for(let i=0;i<=N;i++){const t=a+(b-a)*i/N;if(t>lim)break;ts.push(t)}
+if(Sx.hi&&Sx.lo&&ts.length>1){x.beginPath();ts.forEach((t,i)=>{const X=ax.X(t),Y=ax.Y(bacAt(Sx.hi,t)/mx);i?x.lineTo(X,Y):x.moveTo(X,Y)});
+ for(let i=ts.length-1;i>=0;i--)x.lineTo(ax.X(ts[i]),ax.Y(bacAt(Sx.lo,ts[i])/mx));x.closePath();x.fillStyle='rgba(255,176,32,.14)';x.fill()}
+curve(x,ax,ts.map(t=>[t,bacAt(m,t)/mx]),'#ffb020','rgba(255,176,32,.35)');drinkTicks(x,ax,a,b);
+const tt=clampN(insp,a,b),bv=bacAt(m,tt);marker(x,ax,Hh,tt);
+x.fillStyle='#fff';x.beginPath();x.arc(ax.X(tt),ax.Y(bv/mx),6,0,7);x.fill();label(x,ax,W,tt,bv/mx,f(bv)+' ‰ · '+hhmmOf(tt));
+const lo=Sx.lo?Sx.lo.peak(a,b).v:0;
+$('bacNote').textContent=m&&pk.v>.005?`Höchstwert ca. ${f(pk.v)} ‰ um ${hhmmOf(pk.t)} (typische Schwankung ${f(lo)} – ${f(pkHi)} ‰). Die Punkte unten sind deine eingetragenen Getränke.`:'Noch keine alkoholischen Getränke eingetragen.'}
+/* ===================== Smiley ===================== */
+let moodCur=0,moodTgt=0,moodRaf=0;
+const SM_CAP=['Entspannt','Gute Laune','Breites Grinsen','Lachanfall'];
+function drawMood(m){
+ const s=clampN(m/.35,0,1),o=Math.pow(clampN((m-.3)/.7,0,1),.85),sq=clampN((m-.66)/.12,0,1),tr=clampN((m-.82)/.18,0,1);
+ const hw=14+15*s+7*o,cy=80-6*s-4*o,cu=cy+1+13*s,cl=cu+3+46*o,x0=60-hw,x1=60+hw;
+ const d=`M${x0.toFixed(1)} ${cy.toFixed(1)}Q60 ${cu.toFixed(1)} ${x1.toFixed(1)} ${cy.toFixed(1)}Q60 ${cl.toFixed(1)} ${x0.toFixed(1)} ${cy.toFixed(1)}Z`;
+ $('smMouth').setAttribute('d',d);$('smclipP').setAttribute('d',d);
+ const top=cy-2;$('smTeeth').setAttribute('y',top);$('smTeeth').setAttribute('height',(o>.12?8+7*o:0).toFixed(1));
+ const bot=cy+(cl-cy)/2;$('smTongue').setAttribute('cy',(bot-1).toFixed(1));$('smTongue').setAttribute('ry',(o>.35?9*o:0).toFixed(1));$('smTongue').setAttribute('rx',(hw*.55).toFixed(1));
+ ['smEL','smER'].forEach(i=>$(i).parentNode.style.opacity=1-sq);['smAL','smAR'].forEach(i=>$(i).setAttribute('opacity',sq));
+ $('smBrows').setAttribute('transform','translate(0 '+(-5*m).toFixed(1)+')');
+ $('smCL').setAttribute('opacity',(.55*clampN(m*1.6,0,1)).toFixed(2));$('smCR').setAttribute('opacity',(.55*clampN(m*1.6,0,1)).toFixed(2));
+ $('smTears').style.opacity=tr;
+ const lv=m<.08?0:m<.3?1:m<.6?2:3,sm=$('smiley');
+ if(sm.dataset.lv!==String(lv)){sm.dataset.lv=lv;$('smCap').textContent=SM_CAP[lv]}}
+function moodStep(){const d=moodTgt-moodCur;if(Math.abs(d)<.002){moodCur=moodTgt;drawMood(moodCur);moodRaf=0;return}
+ moodCur+=d*.08;drawMood(moodCur);moodRaf=requestAnimationFrame(moodStep)}
+function setMood(b){moodTgt=clampN((+b||0)/1.2,0,1);if(!moodRaf)moodRaf=requestAnimationFrame(moodStep)}
+/* ===================== Admin-Modus (versteckt: 5× aufs Logo tippen) ===================== */
+const isAdmin=()=>{try{return sessionStorage.getItem('m27adm')==='1'}catch(e){return false}};
+let taps=0,tapT,fails=0,lockUntil=0;
+$('logo').addEventListener('click',()=>{clearTimeout(tapT);taps++;tapT=setTimeout(()=>taps=0,1800);
+if(taps>=5){taps=0;isAdmin()?openAdmin():openLogin()}});
+function showAdminPill(){$('apill').style.display=isAdmin()?'flex':'none'}
+function openLogin(){$('sheet').className='sheet';
+$('sheet').innerHTML=`<div class="sh-h"><div class="lockic">${ic('lock')}</div><h3>Admin-Zugang</h3><button class="xbtn" onclick="closeR()" aria-label="Schließen">${ic('x')}</button></div>
+<label for="pw">Passwort</label><input id="pw" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Passwort eingeben">
+<div class="msg" id="pwmsg"></div><div class="arow"><button class="btn pr" onclick="checkPw()">Entsperren</button></div>`;
+$('ov').classList.add('on');$('pw').addEventListener('keydown',e=>{if(e.key==='Enter')checkPw()});setTimeout(()=>$('pw')&&$('pw').focus(),300)}
+function checkPw(){const now=Date.now();
+if(now<lockUntil){$('pwmsg').textContent='Zu viele Versuche – bitte '+Math.ceil((lockUntil-now)/1000)+' s warten.';return}
+const ok=sha256('m27|'+$('pw').value)===ADMIN_HASH;
+if(ok){try{sessionStorage.setItem('m27adm','1')}catch(e){}fails=0;showAdminPill();openAdmin()}
+else{fails++;if(fails>=5){lockUntil=now+30000;fails=0}
+$('pwmsg').textContent='Falsches Passwort.';$('pw').value='';const s=$('sheet');s.classList.remove('shake');void s.offsetWidth;s.classList.add('shake')}}
+function openAdmin(){if(!isAdmin())return openLogin();
+$('sheet').className='sheet';
+$('sheet').innerHTML=`<div class="sh-h"><div class="lockic">${ic('lock')}</div><h3>Admin-Modus</h3><button class="xbtn" onclick="closeR()" aria-label="Schließen">${ic('x')}</button></div>
+<div class="sh-n" style="margin-top:0">Alle Änderungen gelten nur für dieses Gerät und diesen Browser.</div>
+<h4>Getränke ein-/ausblenden</h4>
+<div class="tgl" id="tgl">${items.filter(i=>!i.custom).map(i=>`<button class="tg${cfg.hidden.includes(i.name)?' off':''}" data-n="${esc(i.name)}">${esc(i.name)}</button>`).join('')}</div>
+<h4>Sicherung</h4>
+<textarea id="bk" placeholder="Hier erscheint die Sicherung (JSON) – oder zum Importieren einfügen."></textarea>
+<div class="arow"><button class="btn" onclick="bkExport()">Exportieren</button><button class="btn" onclick="bkImport()">Importieren</button></div>
+<div class="msg" id="amsg" style="color:var(--gr)"></div>
+<h4>Gefahrenzone</h4>
+<div class="arow"><button class="btn dg" onclick="wipeAll()">${ic('trash')}Alle Daten auf diesem Gerät löschen</button><button class="btn" onclick="adminLogout()">Abmelden</button></div>`;
+$('sheet').querySelectorAll('.tg').forEach(b=>b.onclick=()=>{const n=b.dataset.n;const k=cfg.hidden.indexOf(n);
+if(k>=0)cfg.hidden.splice(k,1);else cfg.hidden.push(n);b.classList.toggle('off',k<0);saveCfg();renderChips();renderList()});
+$('sheet').scrollTop=0;$('ov').classList.add('on')}
+function bkExport(){$('bk').value=JSON.stringify(payload());$('bk').focus();$('bk').select()}
+function bkImport(){try{const d=JSON.parse($('bk').value);if(!d||typeof d!=='object')throw 0;applyData(d);renderChips();renderList();renderLog();calc();$('amsg').style.color='var(--gr)';$('amsg').textContent='Import erfolgreich.'}catch(e){$('amsg').style.color='#ff8a95';$('amsg').textContent='Ungültige Sicherung.'}}
+function wipeAll(){if(!confirm('Wirklich alle gespeicherten Daten auf diesem Gerät löschen?'))return;
+try{localStorage.removeItem('m27');localStorage.removeItem('m27a');localStorage.removeItem('m27b')}catch(e){}
+cfg={hidden:[]};applyData({});renderChips();renderList();renderLog();calc();closeR()}
+function adminLogout(){try{sessionStorage.removeItem('m27adm')}catch(e){}showAdminPill();closeR()}
+
+/* ===================== Eingaben ===================== */
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.t));
+const segBind=(id,fn)=>document.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{document.querySelectorAll(`#${id} button`).forEach(x=>x.classList.toggle('on',x===b));fn(b.dataset.v)});
+segBind('sexseg',v=>{prof.sex=v==='f'?'f':'m';prof.set=true;calc()});
+segBind('habseg',v=>{prof.hab=+v;prof.set=true;calc()});
+segBind('foodseg',v=>{food[todayKey()]=+v;calc()});
+['w','hgt','age'].forEach(id=>$(id).oninput=readProf);
+$('q').oninput=e=>{query=e.target.value;renderList()};
+$('ov').addEventListener('click',e=>{if(e.target.id==='ov')closeR()});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;closeR();if($('nameCancel').style.display!=='none')$('nameov').classList.remove('on')});
+$('now').oninput=()=>{if($('now').value)$('now').dataset.m=1;else delete $('now').dataset.m;calc()};
+$('now2').oninput=()=>{$('now').value=$('now2').value;$('now').oninput()};
+
+/* ===================== Start der App ===================== */
+function startApp(opts={}){if(started)return;started=true;
+$('app').hidden=false;document.title=CONFIG.TITLE;$('appTitle').textContent=CONFIG.TITLE;
+PREVIEW=!!opts.preview;$('vpill').style.display=PREVIEW?'flex':'none';
+drawMood(0);hydrate();loadCfg();load();loadBoard();fillProfUI();applyInfo();showAdminPill();renderChips();renderList();renderLog();updateMe();setConn(null);
+lastDay=todayKey();calc();
+if(!U.name)openName(false);
+connect();poll();if(U.name)pushScore(true);
+setInterval(calc,30000);
+setInterval(()=>{connect();poll()},20000);  /* bei wackeligem Netz: Live-Verbindung selbst wieder aufbauen */
+window.addEventListener('online',()=>{connect();poll(true);pushScore(false)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;calc();connect();poll()});
+let rz;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(calc,150)})}
+
+/* ===================== Offline-Modus =====================
+   sw.js (liegt neben index.html) speichert die Seite auf dem Handy → die App startet auch ohne Internet */
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))
+ window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+
+/* ===================== Sperrbildschirm / Countdown ===================== */
+(function(){
+const T=Date.parse(CONFIG.UNLOCK_AT),lock=$('lock');
+const preview=location.hash===CONFIG.PREVIEW_HASH||new URLSearchParams(location.search).has('vorschau');
+/* Schon freigeschaltet (oder Datum ungültig): Sperrbildschirm gar nicht erst zeigen */
+if(!(T>Date.now())){lock.remove();startApp();return}
+if(preview){lock.remove();startApp({preview:true});return}
+let when;try{when=new Date(T).toLocaleString('de-DE',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})}catch(e){when=CONFIG.UNLOCK_AT}
+$('lkTitle').textContent=CONFIG.TITLE;
+$('lkSub').textContent=CONFIG.LOCK_SUB+' '+when+' Uhr';
+$('lkGrid').classList.toggle('nod',!CONFIG.SHOW_DAYS);
+let done=false;
+const M=CONFIG.MOTTOS||[];let mi=0;
+const motto=()=>{if(!M.length)return;const el=$('lkMotto');el.style.opacity=0;setTimeout(()=>{if(done)return;el.textContent=M[mi++%M.length];el.style.opacity=1},400)};
+motto();const mIv=setInterval(motto,4500);
+const put=v=>['lkD','lkH','lkM','lkS'].forEach((id,i)=>{$(id).textContent=p2(v[i])});
+function render(){if(done)return;
+ const ms=Math.max(0,T-Date.now()),tot=Math.floor(ms/1000);
+ const d=Math.floor(tot/86400),h=Math.floor(tot%86400/3600),m=Math.floor(tot%3600/60),sec=tot%60;
+ put(CONFIG.SHOW_DAYS?[d,h,m,sec]:[0,h+d*24,m,sec]);
+ if(ms>0)return;
+ done=true;clearInterval(iv);clearInterval(mIv);document.removeEventListener('visibilitychange',vis);
+ lock.classList.add('done');$('lkMotto').textContent='Los geht’s! 🍻';$('lkMotto').style.opacity=1;
+ setTimeout(()=>{startApp();lock.classList.add('out');setTimeout(()=>lock.remove(),900)},900)}
+const iv=setInterval(render,250);
+const vis=()=>{if(!document.hidden)render()};
+document.addEventListener('visibilitychange',vis);
+/* #vorschau an die bereits offene Seite angehängt */
+window.addEventListener('hashchange',()=>{if(done||location.hash!==CONFIG.PREVIEW_HASH)return;
+ done=true;clearInterval(iv);clearInterval(mIv);document.removeEventListener('visibilitychange',vis);lock.remove();startApp({preview:true})});
+render()})();
+</script></body></html>
